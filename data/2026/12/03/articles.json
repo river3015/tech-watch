@@ -1,0 +1,2837 @@
+[
+  {
+    "id": "d4f2624e8a254391264d6e67b85a0997c608ee941c581d37acec9b6cbb29098c",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+    "title": "AWS Ops Agent code change risk analysis is now generally available",
+    "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learn",
+    "published_at": "2026-12-02T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "3f9b7eede4827f5a1ae773727a5cf10dd40e9f42fe94f2694f44ac831f55d531",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+    "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+    "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, ",
+    "published_at": "2026-12-02T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "21b66169580c08f82951f87e352e28467daf2966c516992d680694f6a83b56b7",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+    "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+    "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts a",
+    "published_at": "2026-12-02T12:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "b89e9c125c1cabf8e6ed224973a01abeae2944a3ffc5f638c99d6155d662fdd4",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+    "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+    "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account o",
+    "published_at": "2026-12-02T08:24:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "40f6a6f76757ae619e3744afe05f77016cf1d50f05f7af2007e510c97b14afcb",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+    "title": "AWS Ops Agent integrates with Well-Architected optimization",
+    "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on y",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "e5162c4f0831bd64e6f8725712caa0bf59d68f9d66d9b9ce52fc62977ae3fac7",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+    "title": "AWS Ops Agent adds constellations for cross-team incident response",
+    "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships bet",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "fcbcbb02cf832b1654a198f056bac2d14c8f1a56711ad746fb8679d7074eccbe",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+    "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+    "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of indepe",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "ebc6e90cb4c423cf87d7e29b122a13cd5b4a9afe42c74099783b4938ac908d5b",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+    "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+    "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "00247f85dc7930ca130d57589fc79e4d3e34f5d9c80aa7992f4be28aa507092e",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+    "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+    "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You stil",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "adca6fdcd49f449ba8a40deee8fe3dd98d8c80398f23d1df3cca9291b0da0020",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+    "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+    "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easie",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "a18f759065428380631de8c5ff63ad82b4bd40dd3b090a586957d0fed79311b6",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+    "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+    "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minu",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "107b94422231bb5cd2c65b96b4b6372e79b56da71900f965f4404731717a4f20",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+    "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+    "summary": "AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ ",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "00751151b81548ee0ef6380e76162d518ef0c9940eaf7ddaf65e64b9849bd8c0",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+    "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+    "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness",
+    "published_at": "2026-12-01T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "d5d0ef7aee388591afde2164bfdaa43b999ef8874a10cc0155fb4cecd59d4711",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+    "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+    "summary": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance cont",
+    "published_at": "2026-12-01T16:11:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "77a8cbec03e0a22c7f77d9f095cc6f4935f9f37a7c5ae865021158f391646124",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+    "title": "Introducing AWS Continuum for software supply chain (Preview)",
+    "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blockin",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "5b9d2076e10515ab75ef61d74c2156ca193c548c8286270b8b3a9d504e5266b1",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+    "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+    "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and d",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "b6e1545864d990fc7d94d32870b9d2291a97f1356ceec0b59f1c30a0a017e164",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+    "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+    "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry alr",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "57fa81eabeb05306e031dc8d2434f43c32063b97277d58203bfa3c3db6f11103",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+    "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+    "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, run",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "da25ec5d30737415ea7a8a07e6ef97f0996b3a184afb6548a23a18d8ff7c1eac",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+    "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+    "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically se",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "a525dece854aa9c1a00812548d57a62de691c825cd63e0389ec79820861f5cc8",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+    "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, cont",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "4b92bb4efab7604721f28222b27cca72b15be0a20425835fb23364f2960f996f",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+    "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+    "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenA",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "3bd1d8ed3e58284d0cdbfd378f1b0c22a29e03939632fac1ceed2a7cf671bb7a",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+    "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+    "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCo",
+    "published_at": "2026-12-01T16:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "82868a1554fbd3a51ba765d917e61a2e8d2aaa059dfe13d6ee32236fa739f076",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+    "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+    "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS s",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "8c4ac9f46756d4094a2bf88b4cf4afaa0881f97cc68e112838117e1632e801ea",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+    "title": "Amazon Athena powered by DuckDB, now available in preview",
+    "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on",
+    "published_at": "2026-12-01T14:59:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "8d764a346300dd6fed6a51fa966a9c0ac248415847acbec77f70e1aae73c6294",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+    "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+    "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional e",
+    "published_at": "2026-12-01T14:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "471385322166ed43abc2c494a80ddec661f960dffebff6c353a304e9ae658e76",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+    "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+    "summary": "Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet ",
+    "published_at": "2026-12-01T13:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "48e6f89559bbd565c512553bd3d2b12c48d7a68031c82f2bef0afbf358a76601",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+    "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+    "summary": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches a threshold you set. AI workloads grow fa",
+    "published_at": "2026-12-01T08:54:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "f2ef5213975f8c707757cf160ded123efa432a61535f74e484d3f58443d56ff0",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+    "title": "Introducing AWS Continuum for agents (Gated Preview)",
+    "summary": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access th",
+    "published_at": "2026-12-01T08:19:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "29b11b4c825e5258f4e026b2dacd473151420649154730b6edf22102d95389eb",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+    "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+    "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-f",
+    "published_at": "2026-12-01T08:08:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "7fe584db041416e50a19d70e474e95ad4178a51093123ce0a5a09bec80dcffe8",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+    "title": "AWS Quick Now Consumes Agent Context from AWS Context",
+    "summary": "AWS Quick can now consume agent context from AWS Context, enhancing agentic interactions in Quick with all of your enterprise knowledge. Most organizations use their own terms, phrases, and acronyms that are scattered across internal resour",
+    "published_at": "2026-12-01T08:07:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "65e5ec3f445c7f5472746ac837c350f36413022c7a9338a9919c6fbb4b3133e1",
+    "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+    "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用",
+    "summary": "AI エージェントがデータを最も多く使う利用者になりつつある中、AWS は分析サービスを DuckDB で作り変えます。DuckDB を搭載した Amazon Athena はクエリを最大 2 倍速く実行し、100 GB 以上のクエリでコストを最大 50% 削減します。DuckDB は今後 Amazon EMR と Amazon Redshift にも導入されます。",
+    "published_at": "2026-12-02T08:48:02+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "a56b1528ca6d3e6141fa8ab00cb87a4dd52408b06555f3883c7667f3683f559b",
+    "url": "https://aws.amazon.com/jp/blogs/news/ai-slc/",
+    "title": "「おはよう」の一言で、営業の一日が動き出す ─ AI エージェントで営業プロセスを再設計する AI-SLC の取り組み",
+    "summary": "企業の営業活動は、顧客との対話を通じて価値を生み出す創造的な仕事です。しかし現場の営業担当者に「一日で最も時間 […]",
+    "published_at": "2026-12-02T06:54:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "2b942505126665675f9114ef9696d78bf7d4a5bda488e0ecca83ac73b138da6d",
+    "url": "https://aws.amazon.com/jp/blogs/news/japan-build-tokyo-2026-cre-booth-and-sessions/",
+    "title": "【開催予告】JAPAN BUILD TOKYO 2026 出展のお知らせ",
+    "summary": "2026 年 12 月 2 日（水）〜4 日（金）に東京ビッグサイトで開催される JAPAN BUILD TOKYO 2026 の「建設 DX 展」（南展示棟 4 階、小間番号 50-24）に出展します。設計、確認申請、現場、竣工後の場面ごとに、建設の仕事の困りごとをクラウドと生成 AI で解決するデモと、設計と施工の記録をつなぐデータ基盤を展示します。",
+    "published_at": "2026-12-01T23:51:25+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "51daefd619407cedabd76049afc96e5abed7e66350cf01004e31f9c55013346f",
+    "url": "https://aws.amazon.com/jp/blogs/news/aws-greenlight-automated-reasoning-ai-agents/",
+    "title": "AWS Greenlight: 最も複雑な業務も AI エージェントに安心して任せられる自動推論サービス",
+    "summary": "AWS Greenlight は、自動推論を使用して AI エージェントの逸脱した動作や予測不能な動作を制御し、エージェントが定められた範囲内にとどまることを数学的に証明するサービスです。現在、プレビュー版として提供されています。本記事では、自然言語で定義したルールを決定論的なルールに変換し、エージェントのハーネスの外側にある強制適用エンジンにデプロイして違反するアクションをブロックする仕組みを解説します。また、Delta Air Lines や LoanLogics などの",
+    "published_at": "2026-12-01T23:10:26+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "a56569138106a2e74c90577cf54b6fe4f694e3ee7ef0b931d517e8abf659416f",
+    "url": "https://aws.amazon.com/jp/blogs/news/announcing-the-general-availability-of-aws-assurance/",
+    "title": "AI を活用したコンプライアンスサービス AWS Assurance の一般提供開始",
+    "summary": "AI を活用したコンプライアンスサービス AWS Assurance の一般提供開始をお知らせします。AWS Assurance は、複数のアカウントとリージョンにまたがるリソースを継続的に検出してエビデンスを収集し、SOC 2、PCI DSS、NIST 800-53 など 15 を超える規制フレームワークにマッピングします。優先度順の具体的な修復の推奨事項、非技術的コントロールへの対応、AI エージェントのスキャンなど、常に監査に対応できる状態を実現する主な機能を紹介します",
+    "published_at": "2026-12-01T22:38:01+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "83841b3e389b87a8477019d2ab860328621495f068646c6846d461950cceda67",
+    "url": "https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/",
+    "title": "AWS と OpenAI がパートナーシップ拡大で企業による AI のセキュリティ確保・構築・スケールを支援",
+    "summary": "AWS re:Invent において、AWS と OpenAI はパートナーシップの拡大を発表しました。Amazon Bedrock で提供される OpenAI の最新サイバーモデル GPT-6 Cyber、対象となるお客様が Amazon Bedrock で Daybreak を利用するための AWS クレジット (総額最大 2,500 万ドル)、Daybreak と統合された AWS Continuum により、脆弱性の迅速な発見と修正を支援します。さらに、両社のエンジニ",
+    "published_at": "2026-12-01T22:36:25+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "308bcd47d68cc294efec6d9ce1ccca3bc0b163c58cb0c372ce3a1ea6aeed40ba",
+    "url": "https://aws.amazon.com/jp/blogs/news/aws-continuum-end-to-end-security-ai-agents/",
+    "title": "AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護",
+    "summary": "AWS Continuum に、Continuum for software supply chain、Continuum for threats、Continuum for agents の 3 つの新機能がプレビューとして加わりました。本記事では、AWS バイスプレジデントの Chet Kapoor が、悪意のあるオープンソースパッケージや MCP サーバーのブロック、本番環境の脅威への自律的な対応、シャドーエージェントを含む AI エージェントの検出により、開発からラン",
+    "published_at": "2026-12-01T22:36:02+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "af0004fcef32d5b5bd031f0e8c5d74069efaaa9cf460121dd696c13de38c6109",
+    "url": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+    "title": "Project C2: 最先端の AI モデルでも見逃すまれなバグを自動推論で検出する AWS の新しい手法",
+    "summary": "Project Code Confidence (Project C2) は、大規模言語モデルと自動推論を組み合わせて、最先端の AI モデルでも見逃すまれなバグを検出する AWS の新しい手法です。本記事では、AWS の Marc Brooker と Soonho Kong が、人気のある 22 のオープンソースプロジェクトで 800 件を超えるバグを発見した成果や、Amazon Aurora などへの適用、インメモリデータベースや分散キーバリューストアで見つかった実際のバ",
+    "published_at": "2026-12-01T22:07:39+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "9269c3ec3d02301476aae7fe5da1107a243bf043f821e1bf9f3cae33f707585a",
+    "url": "https://aws.amazon.com/jp/blogs/news/enterprise-management/",
+    "title": "Kiro のエンタープライズ管理が、Policy as Code によるガバナンスと OpenTelemetry に対応",
+    "summary": "組織は、品質、コスト、セキュリティを管理下に置いたまま、信頼が高まるのに合わせてエージェントの自律性を広げられるようになりました。今回のリリースは、きめ細かな制御、Policy as Code、ほぼリアルタイムの可視化の 3 つの領域にわたります。",
+    "published_at": "2026-12-01T16:42:01+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "6c8f113377c808d576c845bc352bd4f197c5bc78a821fbaa164f03fb14c3553d",
+    "url": "https://aws.amazon.com/jp/blogs/news/memory/",
+    "title": "メモリが Kiro のクライアント間で同期され、Kiro Crew でも使えるようになりました",
+    "summary": "メモリは Kiro のアカウントを通じて、クライアントとデバイスをまたいで同期されます。お使いの各マシンの Kiro IDE と CLI、Kiro Web、Kiro for iOS と Kiro for Android のすべてが、同じメモリをもとに動きます。",
+    "published_at": "2026-12-01T16:41:32+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "0afe369e7ae30646b49c5b8a1a0081ee47a219ef8f472167d4a24f4ff7d3dbaa",
+    "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+    "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+    "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects",
+    "published_at": "2026-12-02T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "7cfe8f7a0aee5f3aaf687af8165d9115bc5642ee3737bb166a01f8580df0b0b5",
+    "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
+    "title": "How Confidential Agents can help you achieve continuous compliance",
+    "summary": "Agents can help turn compliance regulation reviews and background checks into operational reality. They can help slash auditing costs and accelerate time-to-market, but they also introduce a security paradox: How do you trust an agent with ",
+    "published_at": "2026-12-02T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "4f726a9d6a7d775e87e89cf0061f97ca8d6217a715ca85264ffc23c2f5b150d9",
+    "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
+    "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
+    "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps",
+    "published_at": "2026-12-02T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "db259eb32862f67b79146b0cc2513bc7975288a6fb974341e707a0a28a364a26",
+    "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+    "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+    "summary": "Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud , bringing autonomous data agents and natural language exploration to AlloyDB for Postgre",
+    "published_at": "2026-12-02T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "8287f5b189a20d9adbe79a3973c718d3067a175b304d92c2ac36435bcb12352d",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
+    "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
+    "summary": "Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (Q",
+    "published_at": "2026-12-02T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "e84c170cfbdf2ef31773f75e3794ea68859c1d38b3967dbbf3838f53566b5781",
+    "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+    "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+    "summary": "At Google Cloud, we are committed to upholding the highest standards of security, compliance, and digital sovereignty to foster trust across regulated customers including defense ministries, public sector institutions, and allied commands. ",
+    "published_at": "2026-12-02T14:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "a3d0551b064f7741dde25bb444a404bdc9621c14c347b1428511ef60c6b9f181",
+    "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+    "title": "Google Cloud Next 2027 registration is officially open",
+    "summary": "Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027, and registration is live . If you lock in your ticket before January 28, 2027, you can get it for $1,099 USD, and get the earliest access to available",
+    "published_at": "2026-12-01T18:30:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "de5177423aac5919bc8821454613517c404114c7ef335517d66a5fb9bb317989",
+    "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+    "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+    "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector mainte",
+    "published_at": "2026-12-01T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "d0277860242d2255521f5ccdd986eab424fdc50ca6743dfdc42f62e21e36fd87",
+    "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+    "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+    "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is r",
+    "published_at": "2026-12-01T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "410802583a8260b92b62801594df3f0b8e1541536a5c857240c5b4b4f8e46a7c",
+    "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+    "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+    "summary": "Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG(",
+    "published_at": "2026-12-01T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "4f2234cf3d966de062e33d52595ad3306a259dbe34f25fded913cee83e5c6208",
+    "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+    "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+    "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final rep",
+    "published_at": "2026-12-01T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "f5da954b31dcb1a982cc002173c4fe46abaf621ef56b7882ec2a08a6ed029e9f",
+    "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+    "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+    "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI age",
+    "published_at": "2026-12-01T17:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "3b737076aa85219aa26e818fb086aba9dd163b7e2dfb8ef57283c4f7ac2d7819",
+    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "title": "Varlock is joining Cloudflare",
+    "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+    "published_at": "2026-12-02T14:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "cloudflare",
+        "name": "Cloudflare Blog",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "464d6fe7193fc564e0cc08987afb6e1ebff05a4da138f3f22a6534cf679ed659",
+    "url": "https://dev.classmethod.jp/articles/reinvent-2026-data-and-ai-keynote/",
+    "title": "[随時更新] AWS re:Invent 2026 Data & AI Keynote with Dr. Swami まとめ #AWSreInvent",
+    "summary": "AWS re:Invent 2026 Data & AI Keynote with Dr. Swami まとめ記事です。随時更新します。",
+    "published_at": "2026-12-02T16:57:04+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "e46c719b06c9a69cf6ad80c460feac8dfb34a738f813667588e354e53c966fc3",
+    "url": "https://dev.classmethod.jp/articles/20261202-aws-context-in-aws-quick/",
+    "title": "[アップデート] AWS Quick が AWS Context の Agent Context を利用できるようになりました #AWSreInvent",
+    "summary": "AWS Quick が AWS Context の Agent Context に対応しました。管理者が ARN を登録すると、Quick のエージェントは社内用語や略語を踏まえて回答し、データは質問したユーザーの権限の範囲で取得します。",
+    "published_at": "2026-12-02T16:12:33+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "c174ab8838bf103f6bf5be8a9b30b70ac941ec14e7b09725c172ad0962756127",
+    "url": "https://dev.classmethod.jp/articles/aws-credential-daemon-macos/",
+    "title": "AWS Credential Daemon の macOS 版を試してみた",
+    "summary": "Apple silicon の Mac に AWS Credential Daemon（credsd）をユーザー単位でインストールし、aws login の認証情報を AWS CLI から使えることを確認しました。監査ログへの記録と Touch ID による承認も確認できました。",
+    "published_at": "2026-12-02T15:46:44+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "46db3e3321a1a260ddc72580ad5d5a888a8bfaa66da51084c71ea252c1d5982c",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-disney-imagineering-anzellans-bdx-droid/",
+    "title": "「スター・ウォーズ」のアンゼランとBDXドロイドに会える、ディズニー・イマジニアリングのブースを見てきた #AWSreInvent",
+    "summary": "AWS re:Invent 2026でウォルト・ディズニー・イマジニアリングのブースを訪問し、『スター・ウォーズ』のロボット2種類を見てきました。BDXドロイドとAIを搭載したアンゼランの特徴と、AWSを活用した仕組みについて紹介します。",
+    "published_at": "2026-12-02T14:02:45+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "42b0ab9de34fae39fa6aa4d8f8d8dbb521e8d9ef96917fed7b6ccb28b053c968",
+    "url": "https://dev.classmethod.jp/articles/ec2-p7-verarubin-ultraservers-p7-rubin/",
+    "title": "[アップデート] キーノートでEC2のP7-VeraRubin UltraServersとP7-Rubinインスタンスが発表され一般提供開始されました #AWSreInvent",
+    "summary": "re:Invent 2026で発表されたAWS EC2のP7インスタンス（P7-RubinとP7-VeraRubin UltraServers）について、3つのインスタンスタイプの違いや旧世代との比較、実際のコンソール画面での見え方まで詳しく解説します。",
+    "published_at": "2026-12-02T13:38:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "eec678e24eb23844519d84977eaa454e37192e6696468e31a12acabddbdd5fbb",
+    "url": "https://dev.classmethod.jp/articles/202612-aws-assurance-control-tower-first-assessment/",
+    "title": "[新サービス] AWS Assurance を Control Tower 環境で有効化して初回の評価結果を確認してみた #AWSreInvent",
+    "summary": "Control Tower 環境で AWS Assurance を有効化し、Config レコーダーの共存、ランディングゾーンのドリフトの有無、初回の評価結果を確認しました。",
+    "published_at": "2026-12-02T13:19:59+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b02f42fb24c052d70016ed510d703ca905ab57240d9315afd71afbf7a4126ad5",
+    "url": "https://dev.classmethod.jp/articles/aws-credential-daemon-preview/",
+    "title": "AWS Credential Daemon で aws login のトークン保護を試してみた",
+    "summary": "EC2 の NitroTPM を使う tpm バックエンドに aws login のトークンを保管し、AWS CLI が credential_process 経由で短期の認証情報を受け取れることを確認しました。~/.aws に認証情報の文字列は見つからず、ローカルの監査ログも確認できました。",
+    "published_at": "2026-12-02T13:00:10+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "9c5e2a5be9c7701a9ec810b5f78412c6bd0d6d5fb975ace287be15695a1b1775",
+    "url": "https://dev.classmethod.jp/articles/ebs-multi-az-volumes-az-pair-latency/",
+    "title": "Amazon EBS がサポートした multi-AZ ボリュームの書き込み遅延（QD1）を、AZ ペアを変えて測ってみた",
+    "summary": "gp3 と io2 の multi-AZ ボリュームの性能を fio で測定しました。io2 の multi-AZ ボリュームは、QD1 の IOPS が通常のボリュームの 2562〜3069 から 517〜1016 に低下しました。ネットワーク遅延が大きい AZ の組み合わせでは、書き込み遅延の増加幅がありました。",
+    "published_at": "2026-12-02T12:40:15+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "8b8f4439a860e11a66cec7b46057ff7bb1038a87f59defe826bc460b2b14a561",
+    "url": "https://dev.classmethod.jp/articles/s3-vector-hybrid/",
+    "title": "Amazon S3 Vectors のキーワード検索（全文検索）とハイブリッド検索を試してみた",
+    "summary": "Amazon S3 Vectorsが全文検索とハイブリッド検索に対応しました。AWSコンソールでインデックスを作成し、キーワード検索とベクトル検索を組み合わせた検索を試してみました。",
+    "published_at": "2026-12-02T11:00:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "7c90c8fabda3f09fc42b0301a00a72ab257e77ec22556c58986fc6aead4f20c0",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-expo-swag-tshirts/",
+    "title": "バッグ1つでre:Invent 2026に来たのでTシャツを現地調達してきました #AWSreInvent",
+    "summary": "バッグ1つでAWS re:Invent 2026に参加し、手持ちのTシャツが移動日を含めて2日分しかなかったので、会場でSWAGのTシャツを集めました。Expo会場の地図と、集めたTシャツ7枚を企業の紹介とあわせて紹介します。",
+    "published_at": "2026-12-02T10:46:20+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b8db744db7ba3ef04372c15954c9241e108be71f075ea2fc39bf6532de9a232e",
+    "url": "https://dev.classmethod.jp/articles/supabase-realtime-broadcast-binary-payload-tuning/",
+    "title": "Supabase Realtime の通信をカリカリにチューニングした話",
+    "summary": "Supabase Realtime で大量のオブジェクト情報を同期するゲーム作ったけど、回線が弱いとモッサリする……。そんな悩みを解決すべく、Supabase Realtime に新たに追加された「ペイロードのバイナリ対応」を試し、確かな手応えを感じました。",
+    "published_at": "2026-12-02T09:57:52+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "0df4858831bbb374e5456dadd42e6d0d34fab68bc79607083c3019e4d283da20",
+    "url": "https://dev.classmethod.jp/articles/floci-2026-11-lambda-web-functions-aurora-dsql-update/",
+    "title": "2026年11月 Flociアップデートまとめ、Lambda Web FunctionsとAurora DSQLが入った",
+    "summary": "Flociの2.4.0〜2.6.0をまとめました。Lambda Web Functions、Aurora DSQL、EventBridgeの新しいカスタムイベントバスを2.6.0で動かし、デプロイ、IAMトークンでの接続、SQSへの配信を確認しています。2.5.0以降へ上げるときに見直す設定も載せています。",
+    "published_at": "2026-12-02T09:57:20+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "0c507cac99778bedc7630d7fea55c1b89c71fdf88788338a44f5e489213fab20",
+    "url": "https://dev.classmethod.jp/articles/amazon-ec2-p7-verarubin-rubin-aws-cli/",
+    "title": "NVIDIA の GPU を搭載した Amazon EC2 P7-Rubin と P7-VeraRubin UltraServers がリリースされました",
+    "summary": "P7-Rubin は P6-B300 比で GPU 演算性能が 2.6 倍、メモリ帯域が 2 倍です。UltraServers は P6e-GB300 比で 2.3 倍と 2.4 倍です。構成を API から取得し、Capacity Blocks 操作の確認を試みました。",
+    "published_at": "2026-12-02T09:36:01+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "fdac219567fa915843d5ada320a9c878e43293e0a1f9ececa1f94fe72d0cfb49",
+    "url": "https://dev.classmethod.jp/articles/tsnote-s3-lifecycle-tag-expiration-days-from-creation/",
+    "title": "Amazon S3 のライフサイクルルールで、タグを付けた日から N 日後にオブジェクトを削除できますか",
+    "summary": "S3 のライフサイクルルールでタグを付けた日から 30 日後にオブジェクトを削除したいのですが、期限の日数はオブジェクトの作成日から数えられます。タグを付けた日から数え直す方法を紹介します。",
+    "published_at": "2026-12-02T09:30:09+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "71d18f650ac260c9cc6e94f607b06e3454cbdc5f5bad3ea86bcecad41e130223",
+    "url": "https://dev.classmethod.jp/articles/amazon-ergo-bedrock-first-touch/",
+    "title": "Amazon Ergo の構造を調べて、Bedrock で検証してみた",
+    "summary": "公開されたばかりの Amazon Ergo を試してみました。独自課題で日本語 10 課題は機械判定 8/9 から 9/9、コード修正系は 39 回すべて満点、本文の速度は約 210 tok/s。構造の解説と、GLM、DeepSeek、Nemotron との対比も書きました。",
+    "published_at": "2026-12-02T09:28:16+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "1455b8bd12312830ccbb5bc617fb29ed32a2759db00cc8f906701a893acbbfbf",
+    "url": "https://dev.classmethod.jp/articles/snowflake-share-secure-view-quoted-identifiers-ignore-case/",
+    "title": "【Snowflake】QUOTED_IDENTIFIERS_IGNORE_CASEで共有viewがエラーになるのを回避してみた",
+    "summary": "共有先のsessionでQUOTED_IDENTIFIERS_IGNORE_CASEをTRUEにすると、共有したsecure viewがエラーになりました。共有元のschemaにFALSEを設定して回避した手順を紹介します。",
+    "published_at": "2026-12-02T09:25:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "32dfdbfab80fd8e3cc12a0c1c147b6cc5954d8085c158927b5c33d2ec3d547ed",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-report-cop367/",
+    "title": "[レポート] AWS Resilience Hub によるレジリエンスの運用化 #AWSreInvent #COP367",
+    "summary": "セッションで紹介された、次世代 AWS Resilience Hub の内容をまとめました。",
+    "published_at": "2026-12-02T08:45:39+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b46ef96df6b55c4ed4db0e03f5a7ddb102fa305b66a95c1e714de6a4963ca595",
+    "url": "https://dev.classmethod.jp/articles/20261202-cloudfront-anycast-static-ip-domain-name/",
+    "title": "CloudFront の Anycast 静的 IP を関連付けると、cloudfront.net のドメイン名は固定 IP を返すのか確かめてみた",
+    "summary": "CloudFront の Anycast 静的 IP をディストリビューションに関連付けると、`xxxx.cloudfront.net` の名前解決時に動的 IP ではなく固定 IP が返されるのか検証しました。その結果を紹介します。",
+    "published_at": "2026-12-02T08:38:33+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "e02240363865176b9ff742592919a89d70cb70d7520e9630a85081c91547a44e",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-report-cop304/",
+    "title": "【レポート】AI時代の監視と運用をゴルフの4ラウンドで考える「Observability and operations in the AI era」に参加してきました #COP304 #AWSreInvent",
+    "summary": "re:Invent 2026でAI時代のオブザーバビリティと運用をテーマにしたセッションに参加してきました。テレメトリの一元化からDevOps Agentによる調査までの進め方をレポートします。",
+    "published_at": "2026-12-02T08:21:06+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "23cc328b64746cbce587a873bb72c05d3c4e6d4fff262ee0ad5e2d61bc98f3bc",
+    "url": "https://dev.classmethod.jp/articles/azure-cost-daily-check-logic-apps-slack/",
+    "title": "Azure利用費をリソースグループ別に毎日チェックし、閾値超過したらSlackに通知するようにしてみた（Logic Apps + マネージドID）",
+    "summary": "Azure検証環境で予想外のコスト増加に気づくのが遅れた経験から、RG別の日次コストチェックをLogic Appsで自動化しました。マネージドIDとSlack連携を活用した再発防止の仕組みを、ハマったポイントとともにお伝えします。",
+    "published_at": "2026-12-02T07:51:19+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "7a99d0b17491790d796db8262e47323bc5d6143d000d791caa10776dd9fe5091",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-report-tnc215-devops-agent-lab/",
+    "title": "【レポート】 AWS DevOps Agent で3つの障害を調査してアラームから自動で調査を始めるラボに参加してきました #AWSreInvent",
+    "summary": "AWS re:Invent 2026のラボで、AWS DevOps Agentがアプリケーション障害を自動調査する仕組みを体験してきました。Lambda・EC2・RDSの3つの障害調査から、アラーム連携による完全自動化まで、その流れを紹介します。",
+    "published_at": "2026-12-02T07:45:49+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "a7b10ebec2b228e8d7d986018b7d0bbf87f212a773235d8a55bbac295b9a5169",
+    "url": "https://dev.classmethod.jp/articles/2026-12-02-reinvent-sec304-aws-continuum/",
+    "title": "[レポート] AWS ContinuumでIDE・GitLabのマージリクエスト時のCIゲート・稼働中のアプリケーションの3か所で脆弱性を見つけて直すBuilders' Sessionに参加してきました #AWSreInvent",
+    "summary": "AWS re:Invent 2026のBuilders' Sessionで、AWS ContinuumとKiroを用いて、IDEでのコミット前の差分スキャン、GitLabのマージゲート、稼働中のアプリへの継続的なペネトレーションテストまで、脆弱性を見つけて直す一連の流れを体験してきたのでレポートします！",
+    "published_at": "2026-12-02T07:44:29+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "04e0374a722f8dd9c661eb49fac810ce9445a16ba17998bf62dd6dd1f6183150",
+    "url": "https://dev.classmethod.jp/articles/agentcore-policy-third-party-guardrails/",
+    "title": "[アップデート] Amazon Bedrock AgentCore Policyでサードパーティーのガードレールが使えるようになりました！ #AWSreInvent",
+    "summary": "Amazon Bedrock AgentCore Policyでサードパーティーのガードレール（Check Point Lakera Guard）が使えるようになったので試してみました！！！",
+    "published_at": "2026-12-02T07:43:18+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b40221a14c05b934031a2f2f332d5a7c0b5b1a9ec8767e2cedb0b3f0d3da0c1b",
+    "url": "https://dev.classmethod.jp/articles/amazon-ec2-c9gn-preview/",
+    "title": "Amazon EC2 の Graviton5 搭載 C9gn インスタンスのプレビュー提供が開始されました",
+    "summary": "C9gn は C8gn と比べてパケット性能が最大 50%、計算性能が最大 25% 向上すると発表されました。ネットワーク帯域は最大 600 Gbps です。プレビューは米国東部（バージニア北部）で提供されています。",
+    "published_at": "2026-12-02T07:03:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "6c8bc8c986304c30a1090b6fa645be2a300f8ec1472868b36e66c4ebfa1edb14",
+    "url": "https://dev.classmethod.jp/articles/2026-12-02-reinvent-dvt301-aws-transform-custom/",
+    "title": "[レポート] 技術的負債を抱えたコードをAWS Transform customのカスタム変換で解消するBuilders' Sessionに参加してきました #AWSreInvent",
+    "summary": "AWS re:Invent 2026で、AWS Transform customで技術的負債を解消するBuilders' Sessionを受けてきました。言語ランタイムのアップグレードを例に、マネージド変換とカスタム変換、コードベース分析、一括実行までTransformでどこまでできるのかを体験したのでレポートします！",
+    "published_at": "2026-12-02T06:50:19+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "958001b5a4c18d5ac2a7cf9c37f79ae00f283c5e54f6e2b4b039a21d115d178a",
+    "url": "https://dev.classmethod.jp/articles/tsnote-cdk-cross-stack-reference-weak-cannot-delete-export/",
+    "title": "AWS CDK で別のスタックが参照しているバケットの論理 ID を変えると \"Cannot delete export\" で失敗します。弱い参照に移す方法を教えてください",
+    "summary": "AWS CDK のスタック間参照で、リソースの論理 ID を変えるとデプロイが失敗する問題に直面しました。強い参照から弱い参照への移行手順と、その仕組みについて紹介します。",
+    "published_at": "2026-12-02T06:48:21+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "9b0b4afaf578958f7d9d301cd186f05f2a9abf60899fb66ee3faf5842ba6e7f5",
+    "url": "https://dev.classmethod.jp/articles/update-instances-type-x9g-x9gd/",
+    "title": "[アップデート] メモリ最適化されたEC2 X9g、X9gdが追加されました ！ #AWSreInvent",
+    "summary": "AWS Inventで発表された新しいメモリ最適化EC2インスタンス「X9g」と「X9gd」を実際に構築してみました。Graviton5プロセッサを搭載したこれらのインスタンスの特徴と、起動時に気をつけるべき点をご紹介します。",
+    "published_at": "2026-12-02T06:37:50+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b331793efb9bcc5dd9f6c0aaf958168fc76228a21e29c4add6a5379a0514ceff",
+    "url": "https://dev.classmethod.jp/articles/aws-assurance-release/",
+    "title": "AI でコンプライアンス監査準備を継続自動化する「AWS Assurance」が一般提供開されたので試してみた",
+    "summary": "AWS Assuranceがリリースされました。AI搭載のGRCサービスで、AWS環境のリソースを自動検出し、証跡を集めてコンプライアンス対応状況を評価します。今回は実際に環境を構築して、その動作を検証してみたので、ご紹介します。",
+    "published_at": "2026-12-02T06:35:22+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "17c391e020bf5f09c7aecd34598d20c556bf207ecbeeca8b7cef8f6e91e31281",
+    "url": "https://dev.classmethod.jp/articles/2026-12-02-reinvent-mam210-migration-readiness/",
+    "title": "[レポート] オンプレミスからAWSへの移行前に決めておくべきことと、アセスメントの進め方を学ぶChalk Talkに参加してきました",
+    "summary": "AWS re:Invent 2026で、移行する理由の整理、5つの観点のアセスメント、技術的負債の4象限、AWS Transformの活用まで、オンプレミスからAWSへの移行前に決めておくべきことを登壇者と参加者がやり取りしながら掘り下げる対話型のChalk Talkを聞いてきたのでレポートします！",
+    "published_at": "2026-12-02T05:55:47+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "3fdd4bd0fb1de1049a9a2a1088470dbf4e4d54c15c89f88083bbda01c0375a3b",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-kiro-galaxy-run-shop-swag/",
+    "title": "VRで宇宙船を操縦！「Kiro Galaxy Run」を体験して、隣のショップでKiroのカードも買ってきた #AWSreInvent",
+    "summary": "AWS re:Invent 2026でラスベガスに来ています！VRで宇宙船を操縦する「Kiro Galaxy Run」を体験し、隣のショップでKiroのグッズも購入してきました。その様子をご紹介します。",
+    "published_at": "2026-12-02T05:53:30+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "0d61883257f215409b5b181e2c16a51a52de3f5b16c5c9e0eb68903cf5b6fcc5",
+    "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+    "title": "マネジメントされる側の仕事は「文句」を言うこと",
+    "summary": "修正や追加の提案は、コメントまたはGitHubの編集リクエストでお待ちしております。 この記事はダイニー Advent Calendar 2026 2日目の記事です。 ダイニーで一番若いエンジニアのriya amemiya(21歳)です。 2026年11月13日に、次のイベントでこの記事と同じタイトルのLTをしました。 私自身もマネジメントされる側の一人です。 1on1での部下の仕事は、進捗の報告ではなく、文句や違和感、本音を上司に伝えることです。 「最近どう？」 「進捗は順",
+    "published_at": "2026-12-02T01:00:09+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "49a90c5f1c8baf6acd625628051c385fab8d48f1d6b53383a0ab026598679849",
+    "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+    "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+    "summary": "この記事は「Hacobell Developers Advent Calendar 2026」ー 2日目の記事です。 データ設計では、データを 1 行で持ち、変更があるたびに UPDATE で書き換える、CRUD をベースにしたモデリングがよく使われます。一方で、状態を上書きせず、行われた操作を 1 件ずつ記録していくモデリングもあります。直近の開発で、この 2 つを比べる機会がありました。 この記事では、業務システムで金額を見積もる機能を題材に、2 つのモデリングで同じ業務",
+    "published_at": "2026-12-02T00:30:05+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "74f9ca3b4bbbd20aaef65ff1a802a021652b7c14dc88db6f2bfee4e57f47bcad",
+    "url": "https://zenn.dev/syarihu/articles/0fc1c752ced34b",
+    "title": "android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する",
+    "summary": "2026年10月にandroid CLIへ入った android preview render を使うと、Android Studioもエミュレータも使わずにCompose PreviewをPNGにできる 「状態ごとにPreviewを作る」をCompose実装の規約に書き、「Composableの変更があればbefore/afterを撮ってPR本文に表で貼る」をPR作成のskillに書いておくと、AIエージェントがPRを作るたびに見た目の差分がPRに載る スクリーンショットテ",
+    "published_at": "2026-12-02T00:00:06+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4002e5dff7de73576b63222ddf45c5528e97fa2a534cdde2524920ec4f9e9d3e",
+    "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+    "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+    "summary": "こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機能等価性（Functional Equivalence）を形式検証する機能を追加し",
+    "published_at": "2026-12-01T22:42:35+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7cef7fbf61c718d0beecaaca460c8cdfa440245d379fa60d02bc07e6e287954d",
+    "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+    "title": "LLMアプリケーション評価のアンチパターン7選",
+    "summary": "この記事はCyberAgent 26th Fresh Engineer's Advent Calendar 2026の2日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィードバックも利用して、品質を確認する取り組み全般を指します。 評価の進め方はお客様の",
+    "published_at": "2026-12-01T22:00:06+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c6f85cc36c3156fc8bb3c26299755a4bbf620db39cf13c8bbf8b1527d64ab140",
+    "url": "https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a",
+    "title": "JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム",
+    "summary": "こんにちは！jig.jp Engineers' Blog Advent Calendar 2026 の12/2の記事を担当します たくとです！ 今回はCSSだけを使ってリバーシを作ってみました。 本記事で紹介するページは、Mac・Windows・Androidの最新のChromium系ブラウザ（Chrome、Edge、Operaなど）で遊べます。正確にはChrome 157以降が必要です。 Safari、Firefoxでは現在動作しません。また、iPhoneではどのブラウザで",
+    "published_at": "2026-12-01T15:00:08+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1f0e5ea249334f89df8e981d40a39075b0ab4e586dd6a0e9909724d7a9bff2c8",
+    "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+    "title": "無料のCloudflareでMinecraftサーバーを動かす",
+    "summary": "Cloudflare WorkersのFreeプランでMinecraft Javaサーバーを動かし、手元のブリッジ経由で接続できるようにしました。 CloudflareがRustの wasm32-unknown-emscripten ターゲットをWorkersで実験的にサポートしました。 発表記事の最後には、Rust製のMinecraft Javaサーバー「Pumpkin」をDurable Objectで動かすデモが載っています。 Tokioで動くPumpkinをWebAss",
+    "published_at": "2026-12-01T15:00:07+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "175e0bce69a168d0bf5b1fdb08e7fcb8f3a9f0073e2aa737de389016a74b1cda",
+    "url": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
+    "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
+    "summary": "この記事は BABY JOB Advent Calendar 2026 の 2 日目の記事です。 踏み台 EC2 であっても、OS のセキュリティアップデートは欠かせません。昨今は脆弱性が公開されてから悪用されるまでの期間が短くなっており、これまで以上に早くアップデートすることが求められています。しかし、これを継続して実施するには、それなりの工数がかかります。 そこで今回は、踏み台 EC2 を使うたびに最新の状態で起動し、使い終わったら削除することで、踏み台自体のメンテナンス",
+    "published_at": "2026-12-01T15:00:06+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8d60ff8ca523aa96d9b1575d8c2035665fd105cadddaa1b539f928d92f52dbac",
+    "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
+    "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+    "summary": "弊社 MyVision では、コンサル転職希望者向けのMyVisionコンサルティング、IT エンジニア向けのテックゴーなど、複数の転職支援サービス（以下、ブランド）を提供しています。 ブランドごとに、デザインの異なるサイトを運営しています。記事ページも、それぞれのサイトのデザインで表示されます。 記事ページの例： これらの記事は、すべて社内向け管理画面（以下、管理画面）の CMS で管理しています。記事を Markdown で書き、横に並んだプレビューで仕上がりを確かめる機",
+    "published_at": "2026-12-01T09:30:02+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "96bf95610e93cd1261aba5ce59633c90540af32e1e5641845cdc146a65ef6790",
+    "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+    "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+    "summary": "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。 そこで、.claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。マップは、機能を呼ぶ言葉とファイルの場所を並べた Markdown の表です。 設計書から名前の推測しにくい機能では、マップなしでファイルの特定にツール呼び出し 7 回・約 25 秒かかりました。マップを置くと、2 回・約 8 秒で正しいファイル",
+    "published_at": "2026-12-01T05:59:46+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "e0ff494950ad06f8b8a356b070c108ee51710aa6ccb81ca3b834e4cae48778b5",
+    "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+    "title": "Orca Botsが便利すぎたので色々作ってみた",
+    "summary": "初めまして。 Contreaという医療系スタートアップでテックリードをしている河野と申します。 最近エディターをherdrからOrcaに乗り換えました。Orcaは複数のAIコーディングエージェントを管理したり並列で動かしたりできるIDE（= ADE）です。 そんなOrcaの機能の中で、11/20にベータ版でリリースされた「Orca Bots」に最近ハマってます。 Orca Botsは「役割・記憶を持った常駐AIエージェント」です。 「名前、目的、記憶、自動実行の設定」を各自で",
+    "published_at": "2026-12-01T01:00:22+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "362836b7e758f7ff11167318460e067fd6cb7bdbcdc505c6c3c56040ef7b4100",
+    "url": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e",
+    "title": "Muse飲みやってみた【人間主権喪失】",
+    "summary": "",
+    "published_at": "2026-12-02T07:06:55+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "792920508a32c34ee3ebc10e2e4a1bfe40f23c0628772bc9db0972ce95c20c2a",
+    "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8",
+    "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
+    "summary": "",
+    "published_at": "2026-12-01T22:08:43+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "e7a4e2c0520f323c4a635839d3dbaffa59da422e892175e5d0315d14338162ca",
+    "url": "https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e",
+    "title": "AI ハーネスエンジニアリングを実践してAI開発の品質を検証みました",
+    "summary": "",
+    "published_at": "2026-12-02T07:08:04+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b3fa23b27809bbccc93f09900e2c684eb9cc8232852eb4b551f6626667086439",
+    "url": "https://qiita.com/baclam/items/1b6c91f4249127b314d4",
+    "title": "Obsidianを何に使ってんの？",
+    "summary": "",
+    "published_at": "2026-12-02T10:09:02+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9d144f43926b6b079dbce32ea713895601d001b7f812e0831d5a86d220a1a9ad",
+    "url": "https://qiita.com/kozakoza/items/2a3e4a832bbd08a6e680",
+    "title": "RailsでPDFを生成するライブラリを比較（PrawnとFerrum）",
+    "summary": "",
+    "published_at": "2026-11-30T22:32:59+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "01209f77dfe17e6bd8943d34fdd32cb2be1af26e4e0b6a98b00ef61be572e26a",
+    "url": "https://qiita.com/nkp25/items/b108590f8a87f13ec7d2",
+    "title": "Zend_Dateは、ロケールを指定しないとブラウザの言語に合わせて日付を読む",
+    "summary": "",
+    "published_at": "2026-12-02T07:08:19+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "6d15cd1ab0883fb425b636031feaaf63e21683d1579eb355b10fa79038026cf0",
+    "url": "https://qiita.com/implem-mashiko/items/93355e87e53169a62565",
+    "title": "Claude Code に作業ログを書かせて、日報と工数入力をプリザンターで自動化した",
+    "summary": "",
+    "published_at": "2026-12-02T07:04:57+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c5ef906d19da3349938e4bdbfd377190a5b27493877356ded20e9ed5429e347d",
+    "url": "https://qiita.com/ISummer/items/b05a8739d6f690527d1c",
+    "title": "探索的テストを「ツアー×セッションベースドテスト×AI」で仕組み化してみた話",
+    "summary": "",
+    "published_at": "2026-12-02T07:05:59+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0c0fbfeb4ecc3b9b408602bbd355582a89214f8f9dae351c5180273046d4d15d",
+    "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
+    "title": "お前らが AI と書いた記事がクソつまらん理由。",
+    "summary": "",
+    "published_at": "2026-12-02T02:03:05+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "e454856119139cb184d6cc12349e5c49384030368f7aaabefe5503167b81a544",
+    "url": "https://qiita.com/fujithuro/items/207ecbfdaa31982b3772",
+    "title": "AIも読む前提で考えるADR - なぜそうしたのか？を残すために",
+    "summary": "",
+    "published_at": "2026-12-02T06:01:00+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a6d0d6a100b97cf17d1a6cb716f6c434127bf3bc5bbcf284aa3d2365c53311d4",
+    "url": "https://qiita.com/yamaguchi-m25/items/5e1fdb9f1b4e572b3b0a",
+    "title": "日本新聞協会技術委員会賞を受賞したので、文字起こしサービス「ALOFA」を自慢させてください！",
+    "summary": "",
+    "published_at": "2026-12-02T09:58:58+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4e0e289f47eb1176ddf7a96d27a79764604fff8dc8acbbc25040f0ae103045d3",
+    "url": "https://qiita.com/shahin0809/items/2edc0e50a787d391caca",
+    "title": "VS Code 1.147 の Model routers：モデルを自分で選ばなくていい？ Auto・Fusion との違いと when の書き方",
+    "summary": "",
+    "published_at": "2026-12-02T01:14:28+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "61c3cb2dfd69b207462e2448fc0ce3787c7770dc2bde8fc5e9621b20ef3b69fa",
+    "url": "https://qiita.com/na-tamura/items/1b5902743e99f0e122c4",
+    "title": "【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた",
+    "summary": "",
+    "published_at": "2026-12-01T23:42:08+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "3abf5843bf89586c6738032f34b3f902d90504bd60d3479a7f05112a6c3a2a4d",
+    "url": "https://qiita.com/Exastro-community/items/3b833c5d1ff922c31461",
+    "title": "Amazon BedrockをつないでExastroのAIアシスタントを使えるようにする手順",
+    "summary": "",
+    "published_at": "2026-11-30T11:01:11+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2871b34998114502fed30ac31e7471a12e126adef1352e78ae014f166daae49d",
+    "url": "https://qiita.com/katohiro_fi/items/3e9797782148ffb4fd54",
+    "title": "Copilot Coworkで考えるトークン資本経営",
+    "summary": "",
+    "published_at": "2026-12-01T21:26:21+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "3f996ac084bdc8cd604b3ef769aa3130f60dfdc9c6fed940cc4603546dc480c9",
+    "url": "https://qiita.com/Exastro-community/items/2e3cb5c89429f98bb472",
+    "title": "Exastroが構成情報と自動化手順を分ける仕組み ―― WhatとHowの分離とTrusted Autonomy",
+    "summary": "",
+    "published_at": "2026-12-02T13:45:29+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "03b02715e7e00b748310597840a618b2f0dc6ff128223b4b7d133b65725a2dbf",
+    "url": "https://qiita.com/rpiuser1923/items/03f55c2e850999d06230",
+    "title": "文化祭で1600人が利用する入場システムでログイン障害が起きたお話",
+    "summary": "",
+    "published_at": "2026-12-02T02:46:26+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "44236771deff6c51adb58f3d542be7b1fe9961e343310d90b9cd9012b9145632",
+    "url": "https://qiita.com/uhyo/items/5c9a240f4c6256188090",
+    "title": "なぜReactの公式ドキュメントにHTML要素が載っているのか",
+    "summary": "",
+    "published_at": "2026-12-02T07:05:10+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "92d8c63e75cdb68f9954e13917dbe5baa4475fe64b5114b6c8b5566b3bcfa1fb",
+    "url": "https://qiita.com/Nana_777/items/2086674f35546f313153",
+    "title": "【AWS】図解 新しいAmplifyは何が変わったのか 仕組み・ユーザー管理・エージェント対応から整理する【Amplify Gen 3】",
+    "summary": "",
+    "published_at": "2026-12-01T21:49:26+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "38267109d4a4a8ac84a54fdfd7e6f51cc1dde2b5363ddae699780f46f9da046f",
+    "url": "https://qiita.com/metappi/items/d8d4ef4ca6a7be15d3b6",
+    "title": "未経験から入社して丸４ヶ月働いた自分の正直な所感（接客業→エンジニア転職）",
+    "summary": "",
+    "published_at": "2026-12-01T20:07:46+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "feaa1a39e65882d6578346ad8394b083655139e939f587bd7b5de1c97af6a78b",
+    "url": "https://qiita.com/MIDO-ruby7/items/23dfac1f244b85961725",
+    "title": "転職したらリプレイス担当だった件〜チートスキル「AI」で無双できると思ってました〜",
+    "summary": "",
+    "published_at": "2026-12-01T22:22:20+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4981fb1f3d7f2f3d2b05d099d3a53bd4ca243cd11402b8f1f1f619be3aba3a89",
+    "url": "https://qiita.com/har1101/items/916fad6827d96139fe92",
+    "title": "AWS re:Invent 2026 国際交流",
+    "summary": "",
+    "published_at": "2026-12-02T12:55:32+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0cf2045459d0724e1fbda7922684467789675e2b6588e4c5bfd64e5051e50204",
+    "url": "https://wirelesswire.jp/2026/12/95023/",
+    "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
+    "summary": "コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし...",
+    "published_at": "2026-12-02T07:37:22+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a7bf1f66672c27f7ecd9f8dbf98bbb35084d62ae61c2d875674a3abffd6a7470",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+    "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+    "summary": "",
+    "published_at": "2026-12-02T08:29:15+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4a85f97a863668323530cfa9b7664ea2b30fa2568fd98f4f80431cb8515be965",
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+    "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+    "summary": "",
+    "published_at": "2026-12-02T03:03:03+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "092301b5bd4a90dc81133fb7f36e0ae7a7d0f08294ffeb3d47ba97d4f8a6bdaf",
+    "url": "https://note.com/profkoichirito/n/n9a424deffb7e",
+    "title": "「AIが大学を壊している」という話に、大学教員として答える｜koach",
+    "summary": "こんにちは。志柿です。 Hacker Newsというサイトがあります。シリコンバレーのスタートアップ・インキュベーターY Combinatorが運営する掲示板で、テクノロジー・科学・教育などの記事が投稿され、エンジニアや研究者が議論する場所です。英語圏のIT・アカデミア界隈では最も影響力のあるフォーラムの一つ。 そのHacker...",
+    "published_at": "2026-12-02T04:54:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c5f06480ab4a738c1258d6f3a5d436b9558b5d805439a509bdb53068b57e1037",
+    "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
+    "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥",
+    "summary": "11月29日に馬喰町駅において、女性が駅から突き落とされて命を落とすという痛ましい事件が発生した。この事件の容疑者の国籍が中国人であったり、身勝手と言える動機である事から大きな波紋を呼んでいるのだが、こういった波紋を呼ぶ事件の時には偽情報が当然の如く湧いてくる。今回の典型的な偽情報としては次の画像の...",
+    "published_at": "2026-12-02T08:02:26+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a855bc2377e8770ccb2bcdcd5943936370776ad4da4b5a0d061a1fbc5a20b331",
+    "url": "https://www.jnsa.org/result/isms/2026/index.html",
+    "title": "SCS評価制度の要求事項・評価基準とISMSとの対比表|日本ネットワークセキュリティ協会（JNSA）日本ISMSユーザグループ",
+    "summary": "SCS評価制度の要求事項・評価基準とISMSとの対比表の公開について JNSA/日本ISMSユーザグループはISMSの健全なる普及を目指して活動しているWGです。 経産省から参考情報としてSCS評価制度の要求事項・評価基準とISMSとの対比が公表されていたことから、本WGではその内容を精査し、我々の修正案を公開します。 ISMS取得...",
+    "published_at": "2026-12-02T10:17:10+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "00b0550fac97c9b55d08a03710d47d57783483a5dec4b56729772a8ce0c3f19d",
+    "url": "https://kouki.hatenadiary.com/entry/2026/12/03/001136",
+    "title": "iOSアプリを作るならCloudKitは外せない - Lento con forza",
+    "summary": "これはkouki_dan ひとりアドベントカレンダー3日目の記事です。 p.hatena.ne.jp 僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベ...",
+    "published_at": "2026-12-02T15:18:14+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c6866c7727ba4fd752cac8c1ad1d4d8a20f495ef89af909d9cbe095ce5c31660",
+    "url": "https://togetter.com/li/2777654",
+    "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的に停止されている」という警告と国際電話の番号…Amazonに確認するも一時停止ではなかった",
+    "summary": "naga @naga46460790 注意喚起 #アマゾン #amazon アマゾンの公式ホームページを操作していたら 写真の画面が出てきました。 正式なカスタマーセンターに確認したら アカウントの一時停止はされておらず 電話番号もデタラメだそうです。 絶対にこの画面が出ても、この電話番号に電話をかけないで下さい pic.x.com/yvz9W85...",
+    "published_at": "2026-12-02T09:01:27+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5f324d9340d7d74da797ab8eb7fbdbc928e5a70f5ab02b18be93d52e5eb94b37",
+    "url": "https://gigazine.net/news/20261202-crowdgpt/",
+    "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+    "summary": "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。 CrowdGPT https://www.crowdgpt.net/#home GitHub - Vxtzq/CrowdGPT: CrowdGPT is an open...",
+    "published_at": "2026-12-02T09:13:32+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "298fedd59186b8cd8a468901ffaf7e1b59772e0d546e2b129f669f8798b979ab",
+    "url": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a",
+    "title": "SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita",
+    "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 先日、AWS Certified Solutions Architect - Associate（SAA）に合格しました。 その後、AWSの学習教材である「AWS SimuLearn」に取り組み始め、クラウドプラ",
+    "published_at": "2026-12-02T11:28:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9031640cbe62bc19a0574290f619b0796af92b80fd215df68605720f376523e9",
+    "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
+    "title": "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
+    "summary": "",
+    "published_at": "2026-12-01T21:14:40+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "f1289c6c51a8a9858c4997144834fc068a71871468c5c32f29e8691013103d1b",
+    "url": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
+    "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
+    "summary": "2026年11月29日のYAPC::Tokyo 2026(Day 2・Track C)で登壇したときの資料です。 15年前、事業会社のCTOとして「技術力評価会」を作り、技術力を評価して伸ばす仕組みを運用してきました。続けるなかで、同じ能力でも、誰と組むか、どんな役割を担うかによって成果が変わるこ…",
+    "published_at": "2026-12-02T02:36:30+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4e0b53844f4f4629dea3cac89612d598e9af0f16b8c3f07ebe701779ac7eab97",
+    "url": "https://jellykit.site/",
+    "title": "Jellykit: 540+ Free Online Tools, No Upload",
+    "summary": "Everything you need. Right in your browser.Images. PDFs. Data. Code. Files. All processed directly inside your browser, your files never leave this device.",
+    "published_at": "2026-11-30T14:34:41+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a423c96416227f26878fc038ba15c44e0ac0f5bd25f0667e247edf8f11339782",
+    "url": "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
+    "title": "軍事科学のハンドブック全50章をClaudeに読ませて、セキュリティ運用のスキル9本にしてみた - Qiita",
+    "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Springer から 2026 年に Handbook of Military Sciences という本が出ています。全50章、オープンアクセスで、ライセンスは CC BY 4.0 です。この本を Claude に全章",
+    "published_at": "2026-12-01T14:09:44+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7c0e64163493d1adba725a64c1e12f9fa8371ddfa7edf6f9741f23f3b0454410",
+    "url": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
+    "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
+    "summary": "例えば自分の作っているものをAIにレビューさせて、こういう問題があるかもしれない、と返す機能があったとする。 それを参考に問題がある所を直すのはなかなか良いと思う。 けど、上司がそれを生成して、これをなぜ直さなくていいのか説明してくれ、とか言われたらすげー嫌だよなぁ。 最近のLLMは割とちゃんと分かって...",
+    "published_at": "2026-12-02T00:34:58+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8eb9dacc0543d3f2653a21c13a5c6b758e1e1952ebaff93c4819ed393e17da4f",
+    "url": "https://dc.watch.impress.co.jp/docs/news/2161362.html",
+    "title": "新開発のイメージセンサーを採用した「FUJIFILM X-T6」 AFに「距離マップ」を搭載 新フィルムシミュレーションも",
+    "summary": "",
+    "published_at": "2026-12-02T10:44:04+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "30cf5a8d4b850dc92fb2c680c8c143e5b3c819c1179071ab88f9a25cee11f224",
+    "url": "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html",
+    "title": "【ミニレビュー】視界に情報がある生活 スマートグラス「Even G2」を7カ月使ってみた",
+    "summary": "",
+    "published_at": "2026-12-02T03:43:53+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "af4f3be9f9126cccede8c0c9c65952ada43b5bf6a5eaa0da265d2428b2769c97",
+    "url": "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry",
+    "title": "OpenStackを食べた - NTT docomo Business Engineers' Blog",
+    "summary": "この記事は、NTT docomo Business Advent Calendar 2026 2日目の記事です。 SDPF(Smart Data Platform)クラウド仮想サーバーチームではOpenStackの開発・運用をしています。このたび、食べられるOpenStackがリリースされたので、食べてみました。 はじめに OpenStack の歴史 リリース名の決め方 年号ベースのバージョン...",
+    "published_at": "2026-12-02T00:13:16+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c049fcacb55dd808737ce7ac5f3dadcd9eaf0dd65cb80eaf31f5283be6e97741",
+    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+    "title": "ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+    "summary": "JR東日本グループのクレジットカード「ビューカード」を発行するビューカードは12月2日、会員サイト「VIEW's NET」が外部から不正アクセスを受け、顧客の氏名など個人情報4838件が漏えいしたと発表した。 VIEW's NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困って...",
+    "published_at": "2026-12-02T06:45:23+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a0b3241e37abf7274ac1eeac3112db7f0ee260c3c18c3cee128bd1db2fca506e",
+    "url": "https://gigazine.net/news/20261202-youtube-hits-of-2026/",
+    "title": "YouTubeが「2026年の年間ヒット曲」など再生リスト18種類を公開、M!LK「好きすぎて滅！」など約900本のMVがまとめて視聴可能",
+    "summary": "YouTubeが「2026年の日本のベストヒット曲100」や「J-POPのベストヒット曲50」など、2026年の音楽シーンを沸かせた楽曲を網羅できる再生リスト18種類を公開しました。年間ヒットとJ-POP、アイドルなど複数のジャンルに該当する楽曲があるため被りなしとはいかないものの、およそ900曲のMVを総まくりで確認できます。 以...",
+    "published_at": "2026-12-02T03:33:52+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "08918c7fc99c434465fa79d101602b40c63a15eab289372bfd43cca9dc5043f9",
+    "url": "https://developers.freee.co.jp/entry/remote-2026",
+    "title": "突撃！隣の自律型AIエージェント環境 2026 - freee Developers Hub",
+    "summary": "債権債務ドメインでエンジニアをやっている jaxx です。今年もアドベントカレンダーの季節がやってきましたね。freee Developers Advent Calendar 2026 の 2 日目の記事となります。 毎年「突撃！隣のリモート・オフィス環境」というエントリーを書いていますが、今年は趣向を変えて、各自がプライベートや社内で構築し...",
+    "published_at": "2026-12-02T01:28:19+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "92633e52d401146ef5ca20743d507ea948a84e3eb4363af52eb5dd5ddf8f993a",
+    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+    "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+    "summary": "米Googleは12月1日（現地時間）、Webサイト運営者やコンテンツ制作者に向け、検索経由の読者獲得を支援する新機能と、検索での表示状況や流入を分析するための無料ツール「Google Search Console」の機能拡充を発表した。 Search Consoleでは6月から、検索の生成AI機能「AIモード」や「AI Overviews」などで、登録したWe...",
+    "published_at": "2026-12-02T06:00:26+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c98e3bce7054374d64c6ad74a7e6f317d7763c0e9905ff066a9701c6d401c04e",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161044.html",
+    "title": "データ移行・パーティション管理も完全無料の時代に！ 「disk-manage」がGitHubで公開／市販ツールの有料版に相当する機能をオープンソースで【やじうまの杜】",
+    "summary": "",
+    "published_at": "2026-12-02T00:54:24+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "eb1ec5916084f8651ecc56960cef1afc89ef9c46eae8e7ead0a402c48e801705",
+    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+    "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
+    "summary": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shi...",
+    "published_at": "2026-12-02T03:15:23+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9b78d13e74dce387eb1c4e7ae0aae4a2c689c9ad44bcfb8d72db6526ad5617cd",
+    "url": "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
+    "title": "大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書",
+    "summary": "この記事は最近ではなく、私がプログラミングを始めた約30年前の話です。当時の私が実力不足の状態でWindowsのプログラミングをしようとして挫折したという笑い話です。ためになることは多分ないです。 当時の私はCで単純なデータ処理、テキスト処理をするプログラムを作ることができました。コードはmain関数から始まり...",
+    "published_at": "2026-12-01T22:35:25+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9f3f99cebf6f60da959986c25b9b2918b3182c65f2a1f6449b4be745194a2358",
+    "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+    "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+    "summary": "2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同...",
+    "published_at": "2026-12-02T03:20:44+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9929ffb7f96381487bd288ce0384687a2683c8675f40df4338eb9e6f2f9e5a48",
+    "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
+    "title": "AIエージェントをつないだら、人が暗黙でやっていたことが分かった - Tabelog Tech Blog",
+    "summary": "この記事は 食べログアドベントカレンダー2026 の2日目の記事です🎅🎄 はじめに こんにちは。飲食店向けのモバイルオーダーシステム「食べログオーダー」の開発で、QAチームに所属している池田です。 AIに任せる工程を増やしたのに、人の手間が減らない。工程をつなぐ前の私たちのチームは、そういう状態でした。テスト...",
+    "published_at": "2026-12-02T04:56:25+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1efe62eb8efb271e23f5d075e033fc8d80914dd4dbeadbaf99318c870b64d0c3",
+    "url": "https://forest.watch.impress.co.jp/docs/review/2161043.html",
+    "title": "「Chrome」で「XSLT」が効かなくて困った！――以前の表示を取り戻す「XMLNest」／RSSフィードやサイトマップなども見やすく表示可能、困ってなくても割と便利【レビュー】",
+    "summary": "",
+    "published_at": "2026-12-02T02:09:41+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5ac8f7b4a6fdff1b68f87ff6795385bd3c1d478df33939284aacaabdd577b44b",
+    "url": "https://gihyo.jp/article/2026/12/laravel-rust",
+    "title": "Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp",
+    "summary": "Laravel⁠⁠、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 Laravelは2026年12月1日、Rust向けのWebフレームワーク「Laravel Rust」のベータ版を公開した。ルーティングや認証、データベース操作、バックグラウンド処理用のキューなど、PHP版の機能の大半を備える。APIはRustの書き方にあわせて設計されて...",
+    "published_at": "2026-12-02T07:14:09+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "49c83826c59bfc20f3b806858790917b6b120ecebf7da8056e8a9798c89c1f30",
+    "url": "https://note.com/mul73/n/n161a9eb31c37",
+    "title": "主体性の無い馬鹿が40歳を超えて狂っているだけ｜✹✹☆",
+    "summary": "最近、40歳を超えた独身男性が狂い始めるという話をよく目にする。休日に遊ぶ相手がいない、体調を崩しても看病してくれる人がいない、仕事以外で誰からも必要とされない。そうした状況に耐えられなくなり、徐々に精神を病んでいくらしい。 しかし、こうした話を読んでいて思うのは、本当に独身であることが原因なのかと...",
+    "published_at": "2026-12-02T05:49:47+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2184694b9ac34e442891e5d1d26e4000634df3395f911c209de82ced17ce3b84",
+    "url": "https://togetter.com/li/2777591",
+    "title": "理系の説明あるある「これの何が嬉しいのかというと」←この構文、相手に理解してもらおうという強い意志と優しさを感じる、理系オタクの知恵の結晶みたいで好き",
+    "summary": "JAXA | イプシロンロケット7号機（イプシロンSロケット実証機）の打上げ 「イプシロンロケット7号機（イプシロンSロケット実証機）の打上げ」を掲載しています。 -宇宙航空研究開発機構 JAXA（ジャクサ）は、宇宙航空分野の基礎研究から開発・利用に至るまで一貫して行う機関で… JAXA | 宇宙航空研究開発機構 Ayano AKIY...",
+    "published_at": "2026-12-02T07:10:33+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9e6674d788b24d11ca8f6fa677e967f0f0cd477e3ba236ad2b4961eea862baed",
+    "url": "https://www.cnn.co.jp/showbiz/35255725.html",
+    "title": "映画でダビデ像の性器にまつわるジョーク、裁判所がネットフリックスに罰金 伊フィレンツェ",
+    "summary": "ルネサンスを代表する傑作、ダビデ像にまつわるジョークでネットフリックスに罰金が科された/Getty Images （CNN） ミケランジェロの著名な彫刻「ダビデ像」に関するジョークが映画の中で流れたとして、Netflix（ネットフリックス）に対し42万ユーロ（約7300万円）の罰金が科された。ジョークは彫刻の性器に関するもので...",
+    "published_at": "2026-12-02T09:03:25+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7a6ada97debcfda0be819409c0bded6551bfcd8da9c31d5c6b27b160a8014ca8",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+    "summary": "Comments",
+    "published_at": "2026-12-02T15:52:27+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "62473773bf6914bccd6f003c891a05295835770b31590c9526ef524f79bc7a45",
+    "url": "https://anil.recoil.org/notes/ai-prepping",
+    "title": "AI 'Prepping' for the Medium Term",
+    "summary": "Comments",
+    "published_at": "2026-12-02T16:04:33+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "summary": "Comments",
+    "published_at": "2026-12-02T08:41:23+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ebefef5f4d1fb6e521c5850c68eb013ff92b3fc79dac2a25381d6981babf5ef3",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "title": "Don't Trust People Who Talk Like This",
+    "summary": "Comments",
+    "published_at": "2026-12-02T12:37:23+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9a9ec8024826b4f18f493049c8f1cd704e507cb07573554bf95f83bbdba73654",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "summary": "Comments",
+    "published_at": "2026-12-02T14:48:05+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0cc8ad6c16bce6743ae8b079c47f04349979f1233b212e2354f1148f9557ef17",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "summary": "Comments",
+    "published_at": "2026-12-01T17:52:30+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4317164a850b924a35204d140c36317743617ec57b78400f97ef027afdf42393",
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "summary": "Comments",
+    "published_at": "2026-12-02T16:35:22+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0a21c9c08ca7a2be44bd0039e5afba1cef347e07b51008c09a374e776baa87ad",
+    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "title": "TinyGo 0.45.0",
+    "summary": "Comments",
+    "published_at": "2026-12-02T03:49:59+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "summary": "Comments",
+    "published_at": "2026-12-02T01:56:11+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "432975d7456619ee20d82c2de7f411b37eda9e01b1b3960bbb18d5b1c6d63646",
+    "url": "https://adventofcode.com/",
+    "title": "Advent of Code 2026",
+    "summary": "Comments",
+    "published_at": "2026-11-30T11:52:50+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4a0fd1ab16939d32e0e451af698b3fdf95538b3ee4137cb22fbe5e3643b5577f",
+    "url": "https://openmono.com/",
+    "title": "OpenMono: The open-source mono font",
+    "summary": "Comments",
+    "published_at": "2026-12-02T02:50:06+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ab8aa3015f9c7a10eb0cdcc27f4167ad8856e62bcb9006d62808ee735180d57a",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "summary": "Comments",
+    "published_at": "2026-12-02T11:52:13+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "31c70c8ab4a2f4dc4e43aee6ef92653918a593ace6e2a96c8f56331682b2108f",
+    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+    "summary": "Comments",
+    "published_at": "2026-12-01T20:39:45+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c696bb3104ceae1918c06797f76e2fa1164e6718b14933017dad3ede6a129c72",
+    "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+    "summary": "Comments",
+    "published_at": "2026-12-02T16:23:29+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "be91896f26e194735576add4f5869a39527d76148b0aea62314db577942cad8f",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "summary": "Comments",
+    "published_at": "2026-12-01T16:55:20+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8b57b4c419012bd552ebef60b82e071a2869ffe241d7e187960acbecb645476a",
+    "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+    "title": "Paprika Powers This Village in Serbia",
+    "summary": "Comments",
+    "published_at": "2026-11-29T17:26:28+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5fccd26b35677ecc476b2627ead0d217ca02f27b8b26d4bfbcdd1e069d20b7a9",
+    "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+    "summary": "Comments",
+    "published_at": "2026-12-02T12:00:58+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "24778b3544eeb3f9b4cdafb000da4d040daf2a59d523583a9500cd44528157d7",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "title": "Cryptopocalypse",
+    "summary": "Comments",
+    "published_at": "2026-12-01T15:37:49+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "da1cd117d2aa9edd570b00d12c3679cfef378a8e931009c5199c17ab4709c17b",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "summary": "Comments",
+    "published_at": "2026-12-01T18:05:55+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
+    "url": "https://eugenrochko.com/robots",
+    "title": "Objections to \"AI\"",
+    "summary": "Comments",
+    "published_at": "2026-12-02T14:34:39+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8b5e5c90fed6a947099ab0957d858cc496ce0d4756e03d9b17fb2d3ce05af6f9",
+    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "title": "ATProto's private data protocol is now in beta",
+    "summary": "Comments",
+    "published_at": "2026-12-01T19:07:37+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "484e4b7f9cf2a478f06e7c528a503493b62b4d1e0ab8b1b7b24dba63a74c2f5f",
+    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "title": "Finding your ISP router's credentials",
+    "summary": "Comments",
+    "published_at": "2026-12-02T00:08:29+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b9330803fb323c5de25474c35f4dc30e89b1893d01590ec84409fe97f56fa8bc",
+    "url": "https://sharamp.com/personal/moat/",
+    "title": "The Moat Is Sinking",
+    "summary": "Comments",
+    "published_at": "2026-12-01T22:15:36+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "40f7e66ccf57e35c6a5062c27da0d5327e8b9867b0a2a0e0a55285f34ffc28fc",
+    "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+    "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+    "summary": "Comments",
+    "published_at": "2026-12-02T13:30:34+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9f57847137a8a829bdbcf2d20d22a6cf2019a66b47c12e0960237f4650714ade",
+    "url": "https://joisig.com/code-like-a-viking",
+    "title": "Show HN: Code like a Viking (Hávamál programming language)",
+    "summary": "Comments",
+    "published_at": "2026-12-02T10:27:45+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "eda15fd752dce90ae7bd0a2360a679504b125cf7106996a9fc14c8b11d24c336",
+    "url": "https://p.migdal.pl/kanly/",
+    "title": "Show HN: Learn Japanese kanji by understanding their parts",
+    "summary": "Comments",
+    "published_at": "2026-11-29T17:34:59+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "055d22012f22f68eac1fb1d430890db8ddf3991be26f2dd98c266e35d6ff1c1d",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "Comments",
+    "published_at": "2026-12-01T17:06:27+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "551c14c19c8e27ad1afa0e3cd7cccecb1b19418faaf436f0bf448e751e8c6f53",
+    "url": "https://hugo0.com/micromorts",
+    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+    "summary": "Comments",
+    "published_at": "2026-12-01T14:13:59+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1d0c57fa6cfc5de801083d879a9eee7067b7e83b9d9669bf0c9b5e221b6dc03e",
+    "url": "https://www.microcontroland.org/en/projet.html",
+    "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+    "summary": "Comments",
+    "published_at": "2026-12-01T21:47:47+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "summary": "Comments",
+    "published_at": "2026-12-01T16:27:59+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2c9bd9d5590f04cb75ab6773a82044077d9d2ca1f3496185c15fb6384dec1c0a",
+    "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+    "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...",
+    "published_at": "2026-12-02T15:55:58+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "publickey",
+        "name": "Publickey",
+        "category": "news"
+      }
+    ]
+  },
+  {
+    "id": "e9ecd63b36d751fb4b63e8a5e1fac953665291b2cf1c880623d9211851db49dc",
+    "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+    "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...",
+    "published_at": "2026-12-02T15:53:35+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "publickey",
+        "name": "Publickey",
+        "category": "news"
+      }
+    ]
+  },
+  {
+    "id": "bb00cd76af721da58ebf702cfcb5fa017a1b45877942be00247acd787f4c17eb",
+    "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+    "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...",
+    "published_at": "2026-12-01T20:43:56+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "publickey",
+        "name": "Publickey",
+        "category": "news"
+      }
+    ]
+  },
+  {
+    "id": "5c0f1cd7367b860235b6b9001a75b6b1e380d8ce50c6b42a94d7c5fd933376b0",
+    "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+    "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...",
+    "published_at": "2026-12-01T20:39:36+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "publickey",
+        "name": "Publickey",
+        "category": "news"
+      }
+    ]
+  },
+  {
+    "id": "07b68a158300158e37fce5fa57d16984a71810da7afac6e9d1ee553e5b2db691",
+    "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+    "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+    "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...",
+    "published_at": "2026-12-01T20:36:35+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "publickey",
+        "name": "Publickey",
+        "category": "news"
+      }
+    ]
+  },
+  {
+    "id": "5d792221abb72c35ca3e6bf2a9c520a1d88311a68383f916b676b95d81dc48fe",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html",
+    "title": "Weekly Report: GeoServerに複数の脆弱性",
+    "summary": "GeoServerに複数の脆弱性",
+    "published_at": "2026-12-02T09:07:00+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "jpcert",
+        "name": "JPCERT/CC 注意喚起",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "f7ec1b8e9d7c98de4b6d718568c54eb64c33eb3189d4a97fc4211dc64ce852af",
+    "url": "https://podcasters.spotify.com/pod/show/yurucom/episodes/256-e3t15ab",
+    "title": "乱数は操られている？！【都市伝説】 #256",
+    "summary": "その乱数、操られているかも？シャッフル再生や宝くじ、私たちが信じているランダムの裏で、誰かが糸を引いているのかもしれません…。 【目次】 0:00 シャッフル再生って本当にランダム？ 3:25 Spotifyはランダムをやめた 8:41 偶数と奇数を繰り返すサイコロ 13:47 日本が世界に誇れる発明、疑似乱数 17:06 1フレーム単位で乱数調整 25:59 ゲーマーの倫理観 28:25 乱数操作で懲役25年 33:56 乱数は陰謀論の温床 【参考文献】 ◯伏見正則『乱数』",
+    "published_at": "2026-11-29T09:45:00+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "yurucom",
+        "name": "ゆるコンピュータ科学ラジオ",
+        "category": "podcast"
+      }
+    ]
+  },
+  {
+    "id": "b84f4984961e389e0f4750e814c56d0a8206d603bdd3ee0996740a8eaecd8bd9",
+    "url": "https://backspace.fm/bsmac2026-mac-claude-apps/",
+    "title": "#BSMAC2026 Mac miniを買って、Claudeとプライベートアプリを2つ作った話",
+    "summary": "",
+    "published_at": "2026-12-03T00:01:00+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "backspace",
+        "name": "backspace.fm",
+        "category": "podcast"
+      }
+    ]
+  },
+  {
+    "id": "518ecb0e23f0cfaa7eb111665f8cc367ccda1d86d2076d52370782234cb6cca1",
+    "url": "https://backspace.fm/things-to-keep-in-mind-when-vibe-coding/",
+    "title": "バイブコーディングする際に気をつけるべきこと",
+    "summary": "",
+    "published_at": "2026-12-02T14:20:23+09:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "backspace",
+        "name": "backspace.fm",
+        "category": "podcast"
+      }
+    ]
+  },
+  {
+    "id": "e658270964917c483aafcc196da9a277816816e361246aac426fb9ed9e16fdb8",
+    "url": "https://syntax.fm/1060",
+    "title": "1060: You Can Build Literally Anything (Alchemy)",
+    "summary": "Wes sits down with Sam Goodwin to dig into Alchemy, the Effect-powered, vertically integrated take on infrastructure as code (and a lot more). They discuss Durable Objects, keeping secrets away from agents, drowning in AI pull requests, CI ",
+    "published_at": "2026-12-02T12:00:00+00:00",
+    "collected_at": "2026-12-03T02:25:55.201790+09:00",
+    "sources": [
+      {
+        "id": "syntax",
+        "name": "Syntax",
+        "category": "podcast"
+      }
+    ]
+  }
+]
