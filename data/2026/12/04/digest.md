@@ -1,30 +1,30 @@
 # 2026-12-04 のまとめ
 
-収集 143 件 / ピックアップ 20 件
+収集 248 件 / ピックアップ 21 件
 
 各カテゴリから最大5件を、情報源が偏らないように選んでいます。概要は配信フィードの抜粋です。
 
 ## IT界隈の話題・読みもの
 
-- [Redmond WA Police secretly implemented AI mass surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/) — Hacker News
-- [モデル選びを自動化！VS Code 1.149 の Model router を GUI で作って、判断の点数を見てみた](https://qiita.com/shahin0809/items/4dfccad3a722dd03914c) — Qiita
-- [Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」](https://togetter.com/li/2778225) — はてな：テクノロジー
-- [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) — Cloudflare Blog
-- [40代独身女性だよ](https://anond.hatelabo.jp/20261203035213) — はてな：総合
+- [AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する](https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3) — Qiita
+- [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) — Hacker News
+- [楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず](https://www.itmedia.co.jp/news/article/2612/04/2000003740/) — はてな：テクノロジー
+- [バスの欠点って輸送力が貧弱なのもそうだけど分かりづらいところ 鉄道やその駅ならまずどんな地図にも載るので、部外者や詳しくない人も行動しやすい→「分かりやすいバスの路線図をネットにあげてくれ」](https://posfie.com/@petaritape/p/jllUsoZ) — はてな：総合
+- [全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話](https://zenn.dev/mixi/articles/6ac0b875241771) — Zenn
 
 ## 企業の実践・技術ブログ
 
-- [【レポート】自動化ではなく自律へ、AWSが描くセキュリティの未来「The Future of Security」に参加してきました #SEC001 #AWSreInvent](https://dev.classmethod.jp/articles/reinvent2026-report-sec001/) — DevelopersIO
-- [\[ブースレポート\] AI エージェントの宇宙船クルーを編成する「Galactic Agents」を AWS Village で体験しました #AWSreInvent](https://dev.classmethod.jp/articles/reinvent-2026-galactic-agents/) — DevelopersIO
-- [【レポート】IPを追いかけずにNetwork Firewallのルールを書く「Protect EKS and ECS workloads without chasing pod IPs」に参加してきました #SEC377 #AWSreInvent](https://dev.classmethod.jp/articles/reinvent2026-report-sec377/) — DevelopersIO
-- [\[レポート\]A leader's guide to master AI-native software developmentに参加してきました #SNR307 #AWSreInvent](https://dev.classmethod.jp/articles/a-leaders-guide-to-master-ai-native-software-development/) — DevelopersIO
-- [\[レポート\] 川渡りパズルからCedarまで、SMTソルバーで認可を自動推論する INV507 #AWSreInvent](https://dev.classmethod.jp/articles/reinvent-2026-inv507-puzzles-to-production-smt-logic/) — DevelopersIO
+- [Amazon GameLift Serversの人数・プロセス数・タイムアウトのクォータを検証してみた](https://dev.classmethod.jp/articles/gamelift-servers-quota-limits/) — DevelopersIO
+- [\[アップデート\] AWS Continuum for code vulnerabilitiesがOpenAI Daybreakと連携しました](https://dev.classmethod.jp/articles/2026-12-05-continuum-openai-daybreak-integration/) — DevelopersIO
+- [Amazon GameLift ServersとAppSync Eventsでロビー機能を作ってみた](https://dev.classmethod.jp/articles/gamelift-servers-lobby-appsync-events/) — DevelopersIO
+- [AWS の書類審査サンプル RAPID で Amazon Bedrock Managed Knowledge Base を参照してみた](https://dev.classmethod.jp/articles/rapid-managed-knowledge-base-mcp/) — DevelopersIO
+- [\[レポート\] フロンティアモデル時代にAWS ContinuumとRobinhood Inc.の事例で学ぶ、マシンの速さのアプリケーションセキュリティを聴講してきました #AWSreInvent](https://dev.classmethod.jp/articles/2026-12-05-reinvent-sec384-continuum-machine-speed/) — DevelopersIO
 
 ## 公式の更新情報
 
-- [Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less](https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/) — Google Cloud Blog
+- [AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築](https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/) — AWS 日本語ブログ
+- [Moving to post-quantum cryptography: How enterprises can prepare now](https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/) — Google Cloud Blog
 - [v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) — Terragrunt Releases
-- [ポスト量子暗号 (PQC) の導入を加速](https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/) — AWS 日本語ブログ
 - [GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026](https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/) — GitLab Blog
 - [AWS Cloud WAN now supports Policy Dry Run](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/) — AWS What's New
 
@@ -35,6 +35,7 @@
 
 ## ポッドキャスト
 
+- [My wife made me build this (Interview)](https://changelog.com/podcast/694) — The Changelog
 - [Mobile App Security in the Age of AI Attacks](https://softwareengineeringdaily.com/podcasts/mobile-app-security-in-the-age-of-ai-attacks/) — Software Engineering Daily
 - [People Who Are Really Serious About Packets Should Make Their Own NICs](https://share.transistor.fm/s/99a1e968) — Oxide and Friends
 - [SE Radio 749: Sachin Singh on the Network Time Protocol](https://se-radio.net/2026/12/se-radio-749-sachin-singh-on-the-network-time-protocol) — Software Engineering Radio

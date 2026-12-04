@@ -1,24 +1,24 @@
 {
-  "collected_at": "2026-12-04T06:31:59.092155+09:00",
+  "collected_at": "2026-12-04T20:02:19.109444+09:00",
   "sources": [
     {
       "source_id": "aws-news",
       "name": "AWS What's New",
-      "new": 2,
+      "new": 0,
       "status": "ok",
       "fetched": 100
     },
     {
       "source_id": "aws-jp",
       "name": "AWS 日本語ブログ",
-      "new": 6,
+      "new": 2,
       "status": "ok",
       "fetched": 10
     },
     {
       "source_id": "google-cloud",
       "name": "Google Cloud Blog",
-      "new": 4,
+      "new": 1,
       "status": "ok",
       "fetched": 20
     },
@@ -39,14 +39,14 @@
     {
       "source_id": "gitlab",
       "name": "GitLab Blog",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 20
     },
     {
       "source_id": "cloudflare",
       "name": "Cloudflare Blog",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 20
     },
@@ -60,21 +60,21 @@
     {
       "source_id": "zenn",
       "name": "Zenn",
-      "new": 10,
+      "new": 12,
       "status": "ok",
       "fetched": 20
     },
     {
       "source_id": "qiita",
       "name": "Qiita",
-      "new": 24,
+      "new": 16,
       "status": "ok",
       "fetched": 30
     },
     {
       "source_id": "hatena-it",
       "name": "はてな：テクノロジー",
-      "new": 29,
+      "new": 27,
       "status": "ok",
       "fetched": 30
     },
@@ -102,14 +102,14 @@
     {
       "source_id": "hackernews",
       "name": "Hacker News",
-      "new": 29,
+      "new": 15,
       "status": "ok",
       "fetched": 30
     },
     {
       "source_id": "publickey",
       "name": "Publickey",
-      "new": 2,
+      "new": 0,
       "status": "ok",
       "fetched": 15
     },
@@ -130,7 +130,7 @@
     {
       "source_id": "terragrunt",
       "name": "Terragrunt Releases",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 10
     },
@@ -186,14 +186,14 @@
     {
       "source_id": "se-daily",
       "name": "Software Engineering Daily",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 100
     },
     {
       "source_id": "se-radio",
       "name": "Software Engineering Radio",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 754
     },
@@ -214,16 +214,16 @@
     {
       "source_id": "oxide-and-friends",
       "name": "Oxide and Friends",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 194
     },
     {
       "source_id": "changelog",
       "name": "The Changelog",
-      "new": 0,
+      "new": 1,
       "status": "ok",
-      "fetched": 1022
+      "fetched": 1023
     },
     {
       "source_id": "syntax",
