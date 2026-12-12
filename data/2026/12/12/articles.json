@@ -1,0 +1,1797 @@
+[
+  {
+    "id": "c2dff0e6c705d5552711f49843d2c67fb68243ba3f3c923c993eda8eb4db68bb",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+    "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to",
+    "published_at": "2026-12-11T18:54:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "6422829fecfc574a1410ba3e21982bdee8b298a36a728d78457a56f9305ffa9f",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+    "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream de",
+    "published_at": "2026-12-11T16:56:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "3e47f191cb7d0ee411bc70714bdf92378b0fc95e3fefa55c31b6b49ab99d08f8",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+    "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Am",
+    "published_at": "2026-12-11T15:58:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "7b22c9709350255acb351ec9f57fd329a0a418017b6c963cffdb25be18f5259a",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+    "title": "Amazon S3 Vectors now supports server access logging",
+    "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support sec",
+    "published_at": "2026-12-11T14:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "4067968b891924be0f651d07e1eb50e8f1d82277824bbccfb127b98c4b0b3d6b",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+    "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+    "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support ",
+    "published_at": "2026-12-11T08:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "6677bb09b543052bc9b4444540a98b6d90c05c19c7d212b44297eff1f679fffe",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+    "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+    "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic ov",
+    "published_at": "2026-12-11T08:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "6bd71504f51cfe551485ec59f2f9dc2de6e6cc5bef4d0c61716f0c6d30808542",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+    "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+    "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 da",
+    "published_at": "2026-12-11T08:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "5ae3406c766d8f15bd43e84617f3ccdf62e8f418547b5f2ffa5c17c062476500",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+    "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+    "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. A",
+    "published_at": "2026-12-10T15:07:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "1728e8434bf497883ff1b76bac9df0a3be9a1bfc9a1584e7f2c596a5b17d2cff",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+    "title": "AWS HealthOmics now supports G7 and G7e instances",
+    "summary": "AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and higher memory bandwidth, so",
+    "published_at": "2026-12-10T08:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "3730a636051b8eb3c4954cef46b696a5308d605ba4e2bf0835ed7d5a1690a018",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+    "title": "AWS CloudFormation now supports organization-wide private type sharing",
+    "summary": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code servic",
+    "published_at": "2026-12-09T19:53:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "db1ef1170eef53e130c9bcd9181f5a39cad912ea172418d586d3dc7141c61ade",
+    "url": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/",
+    "title": "Well-Architected Foundations Accelerator と継続的なアセスメント",
+    "summary": "クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。",
+    "published_at": "2026-12-11T12:19:53+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "16377d98827b746fee3cb891f821421e62d1aa7f17104032eb30262b2f102e1e",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+    "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done",
+    "published_at": "2026-12-11T21:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "b48d894a3ee327cb37b873e702ea9d336ebf345f3b7e7f3cab59cab8899a4346",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+    "title": "Practical steps to harden your cloud against machine-speed account takeover",
+    "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are i",
+    "published_at": "2026-12-11T18:20:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "b0be432929a1c79869bf1e7a846d830d64161a948bc92c4d9e62d876b3a1c2e3",
+    "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+    "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+    "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analys",
+    "published_at": "2026-12-11T17:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "b3bb4796307004830065ba08025e7f1e61279f06db18ce4e79106dfe746102b9",
+    "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+    "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+    "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes ",
+    "published_at": "2026-12-11T17:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "a6c004fe7a29a3e186eab08de87bb032fb45985298743160c1bffbed4485dc34",
+    "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+    "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+    "summary": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them",
+    "published_at": "2026-12-11T17:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "136ecec649a432d2f41b0e344ed021983e0a195e8e0eed0da676d076f379c5ea",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps",
+    "published_at": "2026-12-11T15:59:41+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "cloudflare",
+        "name": "Cloudflare Blog",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "2facd0b0efac07860a7c22737aaa0403e8266303b6c6bd3174a0b1972cad9834",
+    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "published_at": "2026-12-11T14:00:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "cloudflare",
+        "name": "Cloudflare Blog",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "9b473e3f4977f99e9ea5b7982ec4e9617c518163d5eb2a4414d5d2505c808a95",
+    "url": "https://dev.classmethod.jp/articles/ollama-mac-disable-cloud-server-json/",
+    "title": "Mac のアプリ版 Ollama のクラウド機能を初回起動から無効にできるのか試してみた",
+    "summary": "Mac のアプリ版 Ollama は Cloud が初期状態でオンだったので、初回起動の前に server.json でオフにしてみました。",
+    "published_at": "2026-12-12T05:53:17+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "50d9e849fd7d411f85528a5a73d800b0a2880ae3c14f8aa074eb765a2794554c",
+    "url": "https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/",
+    "title": "Claude Code v2.1.346 の主要アップデート - OpenTelemetry スパンの拡充とサンドボックスの挙動変更",
+    "summary": "Claude Code v2.1.346 の主要アップデートを解説します。システムプロンプトを OpenTelemetry のスパンに記録できる OTEL_LOG_SYSTEM_PROMPTS を実機で検証し、macOS サンドボックスの新設定や claude -p の終了ステータスなど、更新前に確認したい変更もまとめました。",
+    "published_at": "2026-12-12T05:09:49+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "154278d6abb1d067d864e85a86a1a8b9aae85fbd49886f8a978bfe8819855bda",
+    "url": "https://dev.classmethod.jp/articles/regrowth-2026-glue-data-catalog-business-context-aws-context/",
+    "title": "Glue Data CatalogのBusiness ContextとAWS Contextを段階的に足して、エージェントの売上の答えがどう変わるかを試してみた",
+    "summary": "Glue Data CatalogとAWS Contextを実際に動かして段階的に情報を追加したらどうなるか検証してみました",
+    "published_at": "2026-12-12T03:29:26+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "e2fbf9573ba9aaa0d6807a66ae1321d579b1865e9f25d42835cf44af0d439b62",
+    "url": "https://dev.classmethod.jp/articles/uxdesignatmbt/",
+    "title": "「要望」ではなく「状況」を聞く〜製造部1年目のデザイナーが見た、製造業のサービス開発にUXが欠かせない理由〜",
+    "summary": "リテールから製造部に異動して1年。UI/UXデザイナーの私が、製造業のサービス開発にUXが欠かせないと感じた理由を、AI時代の課題理解やHCDのルーツにも触れながらまとめます。",
+    "published_at": "2026-12-12T03:04:55+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "9cf622199d606acfc66668b00e0ee83d20bf185b4a62ee71c0099331e290fd99",
+    "url": "https://dev.classmethod.jp/articles/cloudflare-access-public-path-overrides/",
+    "title": "Cloudflare Accessで利用者を制限したアプリの/healthだけを公開する：public path overrideの一致範囲を確かめた",
+    "summary": "Cloudflare Accessの既存アプリに、認証なしで公開するパスを足せるpublic path overrideが入りました。workers.devのWorkerで、完全一致とワイルドカードの範囲、大文字小文字やエンコードの扱い、狭いパスの別アプリとの優先を確かめました。",
+    "published_at": "2026-12-12T01:33:44+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b680ee2424055d6c3eb397f8c3cbe101d6115ca8632643a2260d519e80f33a72",
+    "url": "https://dev.classmethod.jp/articles/elevenlabs-content-provenance-api/",
+    "title": "ElevenLabsの音声透かしはどう見つかる？ Content Provenance APIを図解",
+    "summary": "ElevenLabs が公開した Content Provenance API（ベータ）は、音声ファイルから人の耳には聞こえない透かしを探します。音声データに目印を埋め込む仕組みを図で説明し、透かしの検出と生成記録の照合がそれぞれ何を示すかを整理します。",
+    "published_at": "2026-12-12T01:21:55+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "26b23c89285602ef799a86f31d25605d479e54756c9ea78ca75019f7e4779165",
+    "url": "https://dev.classmethod.jp/articles/aurora-dsql-cloudformation-cdc-streams/",
+    "title": "[アップデート] Amazon Aurora DSQL の CDC ストリームが AWS CloudFormation で作成・管理できるようになりました",
+    "summary": "IaC管理できるようになった",
+    "published_at": "2026-12-12T00:50:48+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "71f7f2a98338938094f6c009373dbab1fefebb919a443172600045d268d953de",
+    "url": "https://dev.classmethod.jp/articles/regrowth-2026-osaka-aiagent-update/",
+    "title": "re:Growth 2026 大阪で「AIエージェント周りのre:Inventアップデートをキャッチアップしよう！」というタイトルで登壇しました！ #AWSreInvent #regrowth_osaka",
+    "summary": "re:Invent 2026のAIエージェント関連アップデートから、個人的に気になったIAM for agents・AWS Greenlight・AWS Contextの3つをピックアップして紹介します！！",
+    "published_at": "2026-12-12T00:31:53+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "95b28c4a407d31c55c0a29f726596de368f1d0a3f05e01d33245d69a400a096f",
+    "url": "https://dev.classmethod.jp/articles/aws-context-glossary/",
+    "title": "Claude CodeからAWS ContextのMCPサーバーにつないで、業務用語の定義どおりのSQLが組み立てられるか試してみた",
+    "summary": "AWS Contextで業務用語の定義をS3のMarkdownとGlueテーブルに結び付け、Claude CodeからMCPで質問してみました。テーブル説明なしでも会計年度や除外条件が正しくSQLに反映され、3問とも正解と一致した結果を紹介します。",
+    "published_at": "2026-12-11T23:01:22+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "fa7ba678011ff9b92b8493e69989be1b6c527e5604d9536031d2e9c67a28ff82",
+    "url": "https://dev.classmethod.jp/articles/aws-msad-management-console-access-multiple-roles/",
+    "title": "AWS Managed Microsoft AD のコンソールアクセスの委任で、1 つのユーザーに複数のロールを付与したときの挙動を調べてみた",
+    "summary": "AWS Managed Microsoft AD の 1 ユーザーに複数の IAM ロールを付与した場合の挙動を検証しました。サインイン時のロール選択画面、選択したロールの権限、ユーザーへの割り当てを 1 ロールに戻した場合とグループ経由で割り当てた場合の挙動をまとめます。",
+    "published_at": "2026-12-11T21:30:04+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "318f7db4bc32552236231c74ed9b8d660ccba3bf2d432ad67dbd9981531cdec8",
+    "url": "https://dev.classmethod.jp/articles/amplify-gen3-gentypes/",
+    "title": "Amplify Gen3 でバックエンドの型を生成してフロントエンドで使ってみる",
+    "summary": "Amplify Gen3のDB型生成コマンドで、バックエンドのテーブル定義からTypeScriptの型を自動生成し、Next.jsのフロントエンドで活用する方法を試してみました。",
+    "published_at": "2026-12-11T13:37:32+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "d34b26d84b8f4ef4c3b130798f60edfab6331c9f7a671f67b85a434a287f1e81",
+    "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+    "title": "コンテキストスイッチとの戦い",
+    "summary": "この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えることに大きな負担を感じていました。 この記事では、その負担を減らすために開発環境をど",
+    "published_at": "2026-12-11T21:10:15+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7378b13c010193c317e5203c365bfd06c2cfd686aa7df33a01aa9c1a3b7edc6b",
+    "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+    "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+    "summary": "見知らぬ 1 人とランダムに繋がって 1 対 1 で話す匿名チャットを公開すると、「電気通信事業法の届出が要る」「出会い系サイト規制法に当たる」「無料なら対象外」といった指摘が飛び交う。 この記事は、その指摘を法令と官公庁の文書の原文に当てて切り分ける。 確認日は 2026 年 12 月 11 日です。この記事は法的助言ではありません。個別のサービスは、最後に挙げる窓口で確かめてください。窓口の回答も、後の捜査や裁判の判断を保証する物ではありません。 先に、この記事が前提にす",
+    "published_at": "2026-12-11T11:48:55+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4850783729ffe4f3c1c708f1fe835b82a763d7f607601227ad97831ccc19e7a5",
+    "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+    "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+    "summary": "近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運転AIを開発しています。2025年11月には都心の公道で",
+    "published_at": "2026-12-11T08:00:06+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1a7c8302dff6d981fc64cf9b685535bd1405e1a16f0e5aa70f43605a3e22ed59",
+    "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+    "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+    "summary": "本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら話す会をやっていました。VS CodeやGitHub Copilotの更新が週単",
+    "published_at": "2026-12-11T06:09:51+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "f6c98e739f1e98022c0dd6cd3eaabfcc66d473d3f717abf21a8e164d35360b65",
+    "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
+    "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
+    "summary": "あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議です。 打ち合わせの前 前：過去の議事録を遡って「前回どこまで決まったか」を探して",
+    "published_at": "2026-12-11T00:00:11+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ba136e1a6425e93b5192b7aae1a64d7beb852615a245d9005fa6a3f5078d3e4f",
+    "url": "https://qiita.com/koki-narumi/items/3bc6a7af2a81f456a3af",
+    "title": "勉強しないといけない理由を自分なりに言語化してみた",
+    "summary": "",
+    "published_at": "2026-12-11T21:03:18+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1dc7b8571b440235bffa1d04da2fcb497a7b6accad1e72443f838faed2aed901",
+    "url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952",
+    "title": "Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番",
+    "summary": "",
+    "published_at": "2026-12-11T22:41:22+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8e5f169d1b3446ac6fa1b3c48021e90a0051514522283d6ae7657509515d4e3b",
+    "url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db",
+    "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点",
+    "summary": "",
+    "published_at": "2026-12-10T21:05:32+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "bbb2f2889e53dcc5789d6ef2c20852f70f08210c908319a08c1ffa993c01ba1c",
+    "url": "https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa",
+    "title": "Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵",
+    "summary": "",
+    "published_at": "2026-12-12T07:09:29+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2344f342b3a198cd7e256a02c57208e59a1c002dab222e3e19ff62433925d120",
+    "url": "https://qiita.com/ibuki_hada/items/c71764914e30e9ffb86f",
+    "title": "『システム開発と「具体と抽象」』から学んだ、仕事に活かしたい考え方",
+    "summary": "",
+    "published_at": "2026-12-11T09:31:50+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "18fd95c8addcb84e332978b74eb122064ce9f2b3f9dbce7769ae82c726b24d3b",
+    "url": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62",
+    "title": "今日から始める AI×bot",
+    "summary": "",
+    "published_at": "2026-12-12T12:24:25+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      },
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0533879e620aec329fef7407a049d9ad7b2b71bb98965bcb2609bc55fca9b5fb",
+    "url": "https://qiita.com/tattttt/items/6e1ba6f47579d62303f6",
+    "title": "Node.js（Express）でログインシステムを作ってみた ～bcrypt・セッション管理・3段階ロック・2段階認証～",
+    "summary": "",
+    "published_at": "2026-12-11T07:07:35+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "65e704417ee6e09b807683f5bfb97811c9ee6cb97edc7b3d622195556bf7e8f3",
+    "url": "https://qiita.com/r-ishida/items/93f3b4ce04b1b8340e8b",
+    "title": "Excelの便利機能紹介",
+    "summary": "",
+    "published_at": "2026-12-11T07:05:37+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "eebda49392c0cc4313b60e653f4e3d160b9764db07b732472e95741bdd3bbee4",
+    "url": "https://qiita.com/hiroya0605/items/35164a0b9bbb9c7b0658",
+    "title": "実用的なLinuxコマンド集",
+    "summary": "",
+    "published_at": "2026-12-11T07:03:40+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5e1f91097ac0fcdad34a4b3d6456cee1cd8a4d445359c233c220c5bead83f238",
+    "url": "https://qiita.com/naito_neegi/items/cde26fb9e2e91bc939a3",
+    "title": "『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』を読んで",
+    "summary": "",
+    "published_at": "2026-12-11T07:06:15+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c175efdda9a09fd971ae0e7c0201c53abdd644fe2b314c63ae1bc62974855170",
+    "url": "https://qiita.com/tobisako/items/58603e6489bff6c9ed74",
+    "title": "動画生成AIで妖怪を作ったら首は伸びず狸はアライグマに。狙った姿で出すプロンプトの書き方",
+    "summary": "",
+    "published_at": "2026-12-11T07:11:45+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2ba91e1821fe1b45cfcf3dd373064a7e30333427a770d38a320ed6f0c5fdb77e",
+    "url": "https://qiita.com/izumi_ryousuke/items/92fc4ba36ac5268bbe1b",
+    "title": "5,000本動画の進捗もSNS自動投稿もAI残量も。社内ダッシュボード「GridHub」が業務プラットフォームに育つまで",
+    "summary": "",
+    "published_at": "2026-12-11T07:11:43+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "21cf9f17780141abefee1fbc45e4dfcd552245ad195143afe3aaecf8c23153fa",
+    "url": "https://qiita.com/ht_deko/items/7eb529473b940756070d",
+    "title": "【Delphi】RADWinUI の紹介",
+    "summary": "",
+    "published_at": "2026-12-12T00:01:42+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5be016b7d9e7d7c06874e2a2c7d095b263561055e2caa3ae7d8a70d0607c72b4",
+    "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+    "title": "AI時代の最低限セキュリティ",
+    "summary": "",
+    "published_at": "2026-12-11T21:03:16+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "30bc54223d261ce1e8dd823f47a1cb6aa4a40a825bf5166cf0e4f151473339f9",
+    "url": "https://qiita.com/nabettu/items/10d5a18eb5f65293c0d2",
+    "title": "Apple Magic Keyboardが折り畳めたらいいのに、、、を、実現するアプリ（？）",
+    "summary": "",
+    "published_at": "2026-12-12T07:05:09+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1fc27aa9a233e5ba7f06dfcfa59bdfc4fc4c7becb9a0b31ba64ad1edef69a086",
+    "url": "https://qiita.com/shoukitsuda0310/items/c78904b2921f9127d90c",
+    "title": "Leanで約30兆円規模の金融システムに潜むバグを見つけた話",
+    "summary": "",
+    "published_at": "2026-12-11T09:45:34+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5f75b7a7c1f2be1c19894bc4d2b67fc1b27b93d74b1c8560b3ccdd7deeb869b8",
+    "url": "https://qiita.com/irori/items/acadb9eb87b08e6c9ea1",
+    "title": "ワープロ明朝フォントの生成アルゴリズム",
+    "summary": "",
+    "published_at": "2026-12-11T16:08:51+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7a0af38b5d6be872dccc9fa9e4fe26ad007c547723a23751904355c81e2e8b6e",
+    "url": "https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2",
+    "title": "個人開発における「鶏が先か、卵が先か」問題への泥臭いアプローチ",
+    "summary": "",
+    "published_at": "2026-12-11T21:36:15+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1cdc7c93e378e0a32481b00c3e1c98462c3cb152a46bc2de2c1b318f98560f0b",
+    "url": "https://qiita.com/nonnopo/items/691176fe7573b6393413",
+    "title": "組み込みからWebに転職して1か月、Claude Codeで食らいつく",
+    "summary": "",
+    "published_at": "2026-12-11T09:38:53+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2756f79b1efb24040f399219eb8d74469fea8639f1cbcea478d84494aa3dd39a",
+    "url": "https://qiita.com/tobisako/items/70626a106bf913584b87",
+    "title": "Claude Codeのスキルをサブセッション分割して文脈の劣化と待ち時間を減らす方法",
+    "summary": "",
+    "published_at": "2026-12-10T07:07:49+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ce7cdb19d2a147f27c828b6806ce993c1868c2c1ac3601460f5a2898db533f8e",
+    "url": "https://qiita.com/tomoki-miso/items/4590307b3cf6250e2b64",
+    "title": "Claude Code で使った skill をランキングにしてみた",
+    "summary": "",
+    "published_at": "2026-12-12T11:37:18+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "35722660388528f771429ce16afb267c1c8c1a07fda15d40cadae7684e519958",
+    "url": "https://qiita.com/URAPRO/items/2ec7edf19b58867138ad",
+    "title": "AIが書いたものを人が書いたように見せる意味",
+    "summary": "",
+    "published_at": "2026-12-12T01:51:30+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "286078be1f89dc7720520f92b0ede0130d637265c8a4e8f20c76a513b5c5c945",
+    "url": "https://ascii.jp/elem/000/004/460/4460024/",
+    "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
+    "summary": "Googleが12月8日に公開した画像生成AIモデル「Nano Banana 3」を使った、漫画の仕上げ、1枚のイラストからのアバター作成、動画制作、画像認識など、幅広い活用事例が報告されている。 漫画家のだろめおんさんは、以前のテストと同じページのラフを使い、Nano Banana 3で一度に仕上げた例を投稿した。作画の仕上げや影、...",
+    "published_at": "2026-12-11T02:14:21+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "76172ae1ef43847a81ea31e722384a609e2fe27308a5d86f2a5f7f74a9703a1f",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+    "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+    "summary": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備",
+    "published_at": "2026-12-12T02:09:08+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9ccb44a6990db775535a5bb13d8e34ab797c83c4fa981921e273bae1d86abe32",
+    "url": "https://zenn.dev/pdfractal/articles/c996862f085b5b",
+    "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
+    "summary": "両書に共通するのは、これまで努力してきたにもかかわらず十分な成果を得られなかった人に対して、努力の方向を変えることで成功に近づけるというイメージを提供していることです。読者にとっては、自分の能力や長年の蓄積が不足していると指摘されるよりも、これまで採用してきた方法論に問題があったと説明される方が...",
+    "published_at": "2026-12-12T05:46:58+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "f66cc70aad40dfd383fc84a46334d9d48731101cdd0aea1465780f4ac7c1b8be",
+    "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+    "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+    "summary": "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。 https://classmethod.connpass.com/event/411411/ 1. 動画で概要をざっくり理解する（explainer-video） 2. PRを関心ごとに小さく分け…",
+    "published_at": "2026-12-12T05:47:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "46de3b613ccff968a579150e337d4956ce0b03158408b08e8abd07cdb71dd5ec",
+    "url": "https://japan.cnet.com/article/35256246/",
+    "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+    "summary": "動画を「動画のまま」理解可能に 従来のOpenAIのモデルは、録音や動画を分析する際、音声を文字起こししたり、動画から静止画を抜き出したりする必要があった。新モデルは映像の動きや音そのものを直接処理できる。文字起こしでは分からない話し手の声の調子や周囲の物音、静止画では捉えにくい細かな動きも理解し、音と...",
+    "published_at": "2026-12-11T21:19:51+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "765e93c98ccab4ba3b1eb9d086df277c3e547d1b75212731bb1eddf7806715df",
+    "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+    "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+    "summary": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefox...",
+    "published_at": "2026-12-12T06:01:52+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9e039094ce618c2bbda2fee2d67ae8e2b505b70f3e7018dae769366422d3aff9",
+    "url": "https://certs.nii.ac.jp/news/20261212",
+    "title": "【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について） | UPKI電子証明書発行サービス",
+    "summary": "UPKI電子証明書発行サービスの発行元CAを運用するセコムトラストシステムズ株式会社において、証明書のシリアル番号を生成する仕組みに不備があることが判明しました。 これにより、対象の証明書は失効されることになりました。 利用機関の皆様には、年末のお忙しい時期に多大なご負担をおかけし、誠に申し訳ございませ...",
+    "published_at": "2026-12-12T03:14:31+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "faf2baaba6a21a0bf4089f3682e247a934a928884313f07f3fc633c30fccf718",
+    "url": "https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/",
+    "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン",
+    "summary": "画期的！ Museで作ったミニアプリやカスタマイズしたアバターを、iPhoneのホーム画面に置けるって知ってました？ Screenshot: ヤタガイ/via Muse私がやってみたのは、MetaのパーソナルAIエージェント「Muse」のスペース機能で作ったミニアプリのウィジェット化。なんだか難しそうに聞こえますが、やってみると、普段iPho...",
+    "published_at": "2026-12-12T03:47:08+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "f0761a7e6794e9de17c67cfaf1cc47bc358be71a06ef123ac5e35415d9aae6c6",
+    "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+    "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能",
+    "summary": "",
+    "published_at": "2026-12-11T06:31:27+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9203c5427c89651c33edd4b8b742b36f36ce6cfb3dad4bc5fc7b6944ecc8075d",
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
+    "title": "ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？",
+    "summary": "ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？ SNSやニュースサイトで目にする写真や動画について、「これは本当に撮られたものなのか、それとも生成AIが作ったものなのか」と疑う場面が増えた。生成AIの進化によって、本物と見分けがつかないほど精巧な画像...",
+    "published_at": "2026-12-12T01:29:30+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5ec78455b1b2e8edcb92fd2c1f0e0fcd11d2581e5f23fecaa7571f7534d45f60",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
+    "title": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入",
+    "summary": "カカクコムは12月10日、「食べログ」の開発環境と検証環境が不正アクセスを受け、ユーザーの氏名など個人情報を含むデータの一部が第三者に取得されたことと、閲覧された可能性があることを発表した。 攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制...",
+    "published_at": "2026-12-11T02:32:31+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "912f2cf91e3efce41799c1ac76756d847f445eaa8203dfa9aa3cc3fb179ef24f",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "title": "GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "summary": "English · 简体中文 · 日本語 · 한국어 ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adh",
+    "published_at": "2026-12-12T03:58:40+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7d7e2d3b556825053fb3a79830880d2592831159490b5d2bdd83db04e2a3fae4",
+    "url": "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
+    "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞",
+    "summary": "記者会見で謝罪する全国銀行協会の松本康幸専務理事（右から2人目）ら＝東京都千代田区で2026年12月11日午後4時2分、中川祐一撮影 全国銀行協会（全銀協）は11日、不正アクセスで個人情報が流出した恐れがあり、その中に個人情報漏えい対策のためサービスを利用した人が多数含まれている可能性を明らかにした。今回流出...",
+    "published_at": "2026-12-11T14:51:12+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2e2cf4f46b95ea1139aeccd2d9775f3222274014d116c781f6457b94772a17ed",
+    "url": "https://engineers.ntt.com/entry/202612-advent-calendar-day12/entry",
+    "title": "2Shellの価値は / She said, “Don’t make others suffer for your personal clout.” - NTT docomo Business Engineers' Blog",
+    "summary": "この記事は、NTT docomo Business Advent Calendar 2026の第拾弐日目の記事です。 皆さんどうもこんにちは、@strinsert1Naです。 普段は情報セキュリティ部でマネージャーをやってます。 最近はAI情報処理安全確保支援士でもあります。 最近のAIの進化は凄まじく、サイバーセキュリティの領域でも専門的な部分のほぼ全て...",
+    "published_at": "2026-12-11T23:04:36+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "62c45827920f8fb87ee95d566797e476c74e1c0a1fd428750b6ad611b1d4a6b7",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90512",
+    "title": "韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出 | NHKニュース",
+    "summary": "日本でも人気がある韓国の美容医療アプリ「カンナムオンニ」を運営する会社は、日本の利用者、およそ42万人分の個人情報の流出が新たに確認されたと発表しました。 韓国の美容医療アプリ「カンナムオンニ」を…",
+    "published_at": "2026-12-12T04:13:25+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1ec312e36fdd17608c34899d1983f41fde64141a4c97469167c37a1d53dfac20",
+    "url": "https://www.techno-edge.net/article/2026/12/11/5973.html",
+    "title": "AIが推論中に使う一時データを高価なメモリーからSSDへ、容量単価は約99％減 MiniMaxが基盤ソフト「MFlashKV」を公開 | テクノエッジ TechnoEdge",
+    "summary": "中国のAI企業MiniMaxは12月7日、AIモデルが文章を生成する際に参照する一時データを、SSDに保存して読み出すための基盤ソフトウェア「MFlashKV」をオープンソースで公開しました。同社の最新モデル「MiniMax M4」の運用に使用しているもので、ソースコードと論文をGitHubで公開しています。 対象は「KVキャッシュ」（KV ...",
+    "published_at": "2026-12-11T03:48:27+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "39b3c66cbc330f96998bbcd9d1aa12f93fd9bd4eb6fe1230520ccf23cd702cb9",
+    "url": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
+    "title": "I turned old phones into a distributed NAS and gained 2TB of local storage",
+    "summary": "Pankil is a Civil Engineer turned freelance writer from Ahmedabad, India. As a long-time Windows and Android user, he has extensive knowledge of both operating systems and specializes in creating how-tos and troubleshooting guides. Pankil h",
+    "published_at": "2026-12-12T04:48:59+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a73305c3ce81fbc8b2d5fc9aeef852a062d146e2e67ffbd435adbbd55baa86b6",
+    "url": "https://www.makeuseof.com/windows-settings-causing-wifi-disconnections/",
+    "title": "6 Windows settings that make your Wi-Fi drop out for no obvious reason",
+    "summary": "Oluwademilade is a dentist and tech enthusiast with over five years of writing experience. He joined the MUO team in 2022 and covers a wide range of topics, including consumer tech, iOS, Android, artificial intelligence, hardware, software,",
+    "published_at": "2026-12-11T02:00:26+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "97578565caea5cddf85b344a110862a1e69cefefdedd1c91dde0dc28c0072dfd",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2164272.html",
+    "title": "「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを",
+    "summary": "",
+    "published_at": "2026-12-11T14:25:05+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "37c558b4b242052f0a536c181ddd8491324540ead151e2e7c190b339a4d09cc0",
+    "url": "https://developers.gmo.jp/technology/89786/",
+    "title": "年末年始のバイブコーディング、セキュリティも気をつけて。 / 開発者向けブログ・イベント | GMO Developers",
+    "summary": "この記事は GMOインターネットグループ Advent Calendar 2026 12日目の記事です。 年末年始にバイブコーディングでアプリを作ってみようと思っているみなさまに、ちょっとだけ気にしてほしいことをテーマにお伝えします。 はじめに 気づけばもう年末です。今年も振り返ると何をとっても AI という話が絡んでいて、本当に...",
+    "published_at": "2026-12-11T22:08:35+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4e59c5809209b13d1eaea929f56cc9e74c0797f31010da75ecad9334e814cca4",
+    "url": "https://asus4.hatenablog.com/entry/2026/12/11/how-do-i-punch",
+    "title": "自主制作ゲーム How do I punch?! がOfficial Unity Game Jam 2026で入賞しました - Asus4 onD",
+    "summary": "Unity社が2026年の公式ゲームジャム Official 2026 Unity Game Jam - itch.io に参加し、1週間でゲームを作っていました。 作ったものは↓ itch.io でブラウザで無料で遊べます。PCでもスマホでも遊べます。 30秒の紹介動画も用意したので良かったらみてみてください。 youtu.be 一緒に制作したi_magawaさんの別視点記事...",
+    "published_at": "2026-12-11T07:39:11+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "fb13438dbf78a41d658439ff4776cd13c49d68be8eeeccc912b073b2d85f705f",
+    "url": "https://noguchy.me/posts/rex-terminal-with-claude-code/",
+    "title": "モダンなターミナル「Rex」を使ってみた | noguchy.me",
+    "summary": "Advent Calendar 2026の6日目です。 今日は、新たなターミナルアプリ「Rex」を 使ってみました。 対象読者 Claude Code や Codex をターミナルで使っている方 エージェントに開発サーバーやテストを別のタブで動かしてほしい方 tmux の代わりになるものを探している方 Rex とは Rex は、タブやペインをコマンドから操作...",
+    "published_at": "2026-12-06T10:25:39+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0aa0c51eada354027265a0bd29beefe70e5633659bbd2f6a08ece81d1f361904",
+    "url": "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/",
+    "title": "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 - 日本経済新聞",
+    "summary": "【ヒューストン=大平祐嗣】米国の人工知能（AI）向けデータセンターの巨大集積地・南部テキサス州で約7割の計画が顧客を確保できていないことがわかった。電力と資金確保の裏付けに乏しい新興の投機的な計画を州が選別し始め、建設中止が全米に広がる恐れが出てきた。計画の合計電力使用量、原発177基分に膨張テキサス州...",
+    "published_at": "2026-12-11T23:28:07+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "88200ae2069dd02e646c3eb921ae47c0b5f3e5e66eb7a0068cce87a41ce0a992",
+    "url": "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
+    "title": "マイクロソフト製品に重大な脆弱性 各地で悪用確認、日本に攻撃も：朝日新聞",
+    "summary": "ウェブサイトや業務システムなどを動かす米マイクロソフトのソフトウェアに、重大な脆弱（ぜいじゃく）性が見つかり、同社が修正プログラムの実行を利用者に呼びかけている。すでに世界各地で悪用された事案などが…",
+    "published_at": "2026-12-11T10:34:53+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "626e05489ba6e2aebb044a5c9459e1f2d99d503fc47e1cc745abd5c249c9823c",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "title": "GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "summary": "The most complete, hand-verified list of AI APIs you can use for free, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for Claude Code, Cursor, Codex and every major framework. 🔑",
+    "published_at": "2026-12-11T23:28:09+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9ad89cd38455eb6620063e9575062d999e9a0d610d01b18424c8fcdabf87b035",
+    "url": "https://opentofu.org/blog/supply-chain-26-12-05/",
+    "title": "On the HashiCorp CI credential leak | OpenTofu",
+    "summary": "On December 7th, 2026, HashiCorp announced a credential leak, potentially impacting the supply chain of their binaries and providers. We recommend reading their disclosure. In summary, while they haven't identified any compromised releases,",
+    "published_at": "2026-12-10T01:20:13+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8d6fbe2ef23d1fcad82e5f400c0f0dcb8d6e16008e4bbe48dc57a3be3eed225f",
+    "url": "https://news.yahoo.co.jp/articles/9b69dbd74c2ba8df984bd2e65a1740a6582fe4a3",
+    "title": "サイバー攻撃でプーチン政権の「機密データ」が漏洩…暴かれたロシア軍「本当の限界」の中身（ニューズウィーク日本版） - Yahoo!ニュース",
+    "summary": "ウクライナ戦争でのロシア側の死者は西側の推計を大きく上回る最大72万人だったと判明。国防支出の規模も漏洩したが、「戦力の限界」は別のところに 兵士を使い捨てにするプーチン。今年10月、チェリャビンスク州での軍事演習を視察 ALEXANDER KAZAKOV-SPUTNIK-REUTERS11月初め、2つのハッカー集団「サイバーパルチザン...",
+    "published_at": "2026-12-11T20:39:48+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9a5089a59134682c7a64c462c3f27fb7e59955ad5e09dda5cb7ae0009102e113",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "title": "What's new in TensorFlow 2.22- Google Developers Blog",
+    "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub. Community",
+    "published_at": "2026-12-10T09:56:40+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1f228d24fd1af540f55f9bbd5f8f6dfe62adc0c871e638b13c049ec0ccc2796d",
+    "url": "https://note.com/shi3zblog/n/n0a434ef226fc",
+    "title": "スマートグラスはRokidを買えば間違いない｜shi3z",
+    "summary": "スマートグラスと呼ばれるものは数あるが、ついにマトモに遊び倒せるものが出てきた。言うまでもなく、Rokid Glassである。 Rokidは半年ほど前に買ったのだが、最初はなんというか、他のAIグラスと同じく、鬱陶しいなと思っていた。 ただ、技研まわりでもそれ以外でも、圧倒的にEven G2が流行っていて、まあなんとなくそ...",
+    "published_at": "2026-12-11T21:19:31+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "40e32b02238a97d3e47bd8fc8e9c773f3e8a548da6c9ef4c97d30bcb7417ef67",
+    "url": "https://note.com/leal_hornet6034/n/n933a71de7d0b",
+    "title": "福岡移住はやめておけ。東京から移住して4年、私が失ったもの。｜KORO@東京→福岡",
+    "summary": "「福岡移住はやめておけ」 Googleで検索すると、そんな言葉が出てくる。 給与水準が低い。 仕事の選択肢が少ない。 郊外では車が必要。 冬は意外と寒い。 なるほど。確かに一理ある。 しかし、東京から福岡に移住して4年以上が経つ私が感じているリスクは、少し違う。 福岡移住には、もっと恐ろしい副作用がある。 ① 東...",
+    "published_at": "2026-12-11T14:46:40+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "464144ae59470a690b75b331dda5a86d9c43622af61d22cb75c2e47fd8916aa3",
+    "url": "https://dailyportalz.jp/kiji/pre-computer-office-work",
+    "title": "パソコンが無い時代って会社でどう仕事してたのか！？",
+    "summary": "いまやAIエージェントまで出てきてしまったが、我々の仕事はパソコンで行うのが、当然のことであろう。 だが、そもそもパソコンも無かった昔の時代（昭和）って、一体どのように仕事が行われていたのであろうか？ マジ見当がつかない。もはや仕事が成り立っていたのか、不安になる。 そこで、このたび、当時の会社仕事を...",
+    "published_at": "2026-12-12T02:51:08+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "574a16ad27b81b6bad57d7b862ebd5d9b7a469b07150199c98add9c0d15860b8",
+    "url": "https://note.com/kaerukoakeno/n/nb3ea2e77fbf4",
+    "title": "更年期労働者の最低限のおしゃれとは｜朱野帰子",
+    "summary": "治療のおかげで更年期がだいぶ安定してきた朱野です。その話はまた別で書くとして……。 子育てと仕事の両立がいそがしすぎて買い物にもいけず、そして40歳をすぎてからの体型変化のせいで、もともとわからないおしゃれがますますわからなくなって、43歳くらいで不審者すれすれになってしまった私。しかしそれから３年にわ...",
+    "published_at": "2026-12-12T03:28:42+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1a6b30badb691c99ca779e380edb7063938e470d1f71b4ebc2caf892e8422df4",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "title": "GPT-6.3 Astra",
+    "summary": "Comments",
+    "published_at": "2026-12-11T18:57:48+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "3162cb18ba14548e4b1cd153cd5820746091022ca319fa1ee8b3f92220431aad",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "summary": "Comments",
+    "published_at": "2026-12-12T06:09:21+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "fd44141e8a6956098f3cc30b77c90b856977d4d6bfd888267dd0af47c399364c",
+    "url": "https://neilmacintyre.com/posts/trace-act/",
+    "title": "Notes on the TRACE Act",
+    "summary": "Comments",
+    "published_at": "2026-12-12T05:16:54+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7820db637437427257383748de79b199d51bab8db98c6008deef54c5180ee66c",
+    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+    "summary": "Comments",
+    "published_at": "2026-12-12T10:20:18+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "42167409d519f2dbb1edcee3d78bb48ca3c9562325d10d02c9a4dbd681fe0805",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "title": "Cosmopolitan v5.0",
+    "summary": "Comments",
+    "published_at": "2026-12-11T23:10:41+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "3816aedf3847929c4d7b451ae869470d5d1e4d533f3caba94585acdf195bcefd",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "title": "How Diplomats See the World",
+    "summary": "Comments",
+    "published_at": "2026-12-12T01:09:04+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2370802904862f5374523dbb92a0dd130da449656066b65d5363a06c3b497f2e",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "title": "Show HN: I built a retro game console for my kids",
+    "summary": "Comments",
+    "published_at": "2026-12-10T14:04:33+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a1048bf6a9daf86215fbd01c07938627fc9fde239f5c1de559ddcaa322b032d6",
+    "url": "https://portablemarkdown.com/",
+    "title": "Portable Markdown – A PDF Alternative",
+    "summary": "Comments",
+    "published_at": "2026-12-11T21:32:56+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "162f43b70ec5f1e1c47ccec6a265b41142f16ad097bb50a2c7cb72be5d44c444",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "title": "Detecting unreported random number generation in scientific papers",
+    "summary": "Comments",
+    "published_at": "2026-12-11T21:40:53+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1044326e96f968460e486fa12edd4ed4278408521996f21b1a97f02a6261d496",
+    "url": "https://github.com/plainprince/pwb",
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "summary": "Comments",
+    "published_at": "2026-12-12T10:35:10+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c39e5c42c8129654559d641468632852711ed5edbe473802e3184c6c4ee18371",
+    "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+    "title": "Continual Learning with Symbolic World Models",
+    "summary": "Comments",
+    "published_at": "2026-12-09T20:03:54+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "00fbf1edfc06d1b7925760f25c1b3d5b4df1acb463543da29ec22921bd826e2a",
+    "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+    "title": "Managing Ubuntu Desktops \"As Code\"",
+    "summary": "Comments",
+    "published_at": "2026-12-09T21:45:48+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "41b9c2a9ea2e086d9722af15fe5b5f8b162f5f2ee66a7e049756fb225f0bc7dd",
+    "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+    "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+    "summary": "Comments",
+    "published_at": "2026-12-09T17:17:53+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "afd6cada5b26de8cbfbca05ecb1a504ce2b06df003a2c07de625114c766fb395",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "title": "Jank is being renamed to ClojureNative",
+    "summary": "Comments",
+    "published_at": "2026-12-11T18:53:40+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "efb32bc22f7d498b068d71e72eb3cad105c8037d4c0a8519b2daaec45a207b25",
+    "url": "https://news.ycombinator.com/item?id=50864361",
+    "title": "One-shot fifteen minute game creation as an AI benchmark",
+    "summary": "Comments",
+    "published_at": "2026-12-12T10:19:00+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "38933a5d29294780342db465f54c0fe13b6325dbdf35bb0f4b914cbf19579b2d",
+    "url": "https://cryptography-letter.ai/",
+    "title": "A Statement from Cryptography Researchers",
+    "summary": "Comments",
+    "published_at": "2026-12-11T13:13:34+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "345f38eff14ec18e594918f62e318a6390a1c03c930d16956ba9dccd581c00c2",
+    "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+    "title": "My bike was stolen. I tracked it down and got it back",
+    "summary": "Comments",
+    "published_at": "2026-12-06T22:56:38+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "29b2d71d44b83ec13ee69779db259a81c947abd3deaa89cbdab79f8339666892",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "title": "Ask HN: Technical books for learning AI?",
+    "summary": "Comments",
+    "published_at": "2026-12-11T15:57:15+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ea197d04594c8a6e0ebfc3700e5c7ea2bc770a3c1d9ba622443a09432ddbee0b",
+    "url": "https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/",
+    "title": "The Ardent Titan, part 1",
+    "summary": "Comments",
+    "published_at": "2026-12-06T19:08:46+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "49f59cf45b79c94943e21fbb02c863bbbfeccac61847f981789c456cdb31cf9b",
+    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+    "title": "A kind thing more people should do",
+    "summary": "Comments",
+    "published_at": "2026-12-11T21:23:24+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "093ab3803c2eee35a9ea76b38e63df82b549f2a4d652d7a179085bc12c0b87cb",
+    "url": "https://earendil.com/posts/radius/",
+    "title": "Radius",
+    "summary": "Comments",
+    "published_at": "2026-12-11T14:57:28+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "722f14b21ff80800bd7b3b27d3bd64f9dd735fdc8906783e76b16f9d560e1449",
+    "url": "https://rdui.app/",
+    "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+    "summary": "Comments",
+    "published_at": "2026-12-12T03:38:42+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "summary": "Comments",
+    "published_at": "2026-12-11T21:12:51+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "024768aae296123cb214e03283807c8ff03508660c4a75f26c99a1c5853eb617",
+    "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+    "title": "The Swamp of Brilliant Ideas",
+    "summary": "Comments",
+    "published_at": "2026-12-10T14:00:07+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2260d27773aedc98b8fcb79c8536f22495dc45d0b72f98da56ac2b21ac95579b",
+    "url": "https://eraofai.org/",
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "summary": "Comments",
+    "published_at": "2026-12-12T01:34:36+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "86ebae884537a642d841c48d044b7192344dec2e02e066f01d34818e377f85d6",
+    "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+    "title": "Don McLean has died",
+    "summary": "Comments",
+    "published_at": "2026-12-11T09:42:28+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "60b8ad9be12a8bae1594721977102a3455108fd55694c1ff1cf49162deb5ab02",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "title": "Crush v1.0",
+    "summary": "Comments",
+    "published_at": "2026-12-11T18:05:42+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7d3740bfdf891b7af58b23621611763898a08dbc23e2d0ee18ffa89198e2ea02",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "title": "Lean is cool, but have you heard of Dafny?",
+    "summary": "Comments",
+    "published_at": "2026-12-11T17:42:32+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1dff474bfb30f17016713ee9fc638d6ccd2979e04fc078fddb4e4338b2055528",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "summary": "Comments",
+    "published_at": "2026-12-11T17:12:56+00:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "32919f2ba8ccd60ec34deeb1a8ac4b6b9b5d4dda948d5f307a8d165294417ee4",
+    "url": "https://backspace.fm/foveon2026/",
+    "title": "#BSMAC2026 初めての海外生活、初めてのドイツ生活、あとFoveon",
+    "summary": "",
+    "published_at": "2026-12-12T07:00:00+09:00",
+    "collected_at": "2026-12-12T20:50:52.945318+09:00",
+    "sources": [
+      {
+        "id": "backspace",
+        "name": "backspace.fm",
+        "category": "podcast"
+      }
+    ]
+  }
+]
