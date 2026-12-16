@@ -1,6 +1,6 @@
 # 2026-12-16 のまとめ
 
-収集 153 件 / ピックアップ 25 件
+収集 294 件 / ピックアップ 25 件
 
 各カテゴリから最大5件を、情報源が偏らないように選んでいます。概要は配信フィードの抜粋です。
 
@@ -10,27 +10,27 @@
 
 ## IT界隈の話題・読みもの
 
-- [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) — Hacker News
-- [ターミナルを Rex に移管したら最高すぎた！ | ashunar0](https://ashunar0.dev/posts/rex-terminal/) — はてな：テクノロジー
-- [useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう](https://zenn.dev/calloc134/articles/react-side-effect-patterns) — Zenn
+- [今すぐLeanを使ってください](https://qiita.com/grandchildrice/items/d68fe6425f285f78b738) — Qiita
+- [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/) — Hacker News
+- [「Google ドライブ」上のHTMLを直接プレビュー、「Google サイト」で編集・公開が可能に／](https://forest.watch.impress.co.jp/docs/news/2165327.html) — はてな：テクノロジー
+- [人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した](https://zenn.dev/bita/articles/5b4537891fd9cb) — Zenn
 - [スリコ、新作ボドゲ全16種の発売中止。3COINS運営会社から声明 「外部委託先を含めた企画開発ガイドラインの策定と管理体制の強化を徹底してまいります」](https://game.watch.impress.co.jp/docs/news/2165044.html) — はてな：総合
-- [私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜](https://qiita.com/john-Q/items/819c3c343439caf19cc0) — Qiita
 
 ## 企業の実践・技術ブログ
 
-- [「Claude CodeとClaude Cowork、何が違う？ 非エンジニアのためのCowork入門とデモ紹介」で登壇しました](https://dev.classmethod.jp/articles/261106_claude_cowork_seminar_suzaki/) — DevelopersIO
+- [\[アップデート\] Amazon SES Mail Manager の SMTP relay アクションで、宛先サーバーに拒否された受信者と SMTP 応答がログに出力されるようになりました](https://dev.classmethod.jp/articles/ses-mail-manager-smtp-relay-logs/) — DevelopersIO
 - [Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements](https://blog.cloudflare.com/terms-and-privacy-policy-update/) — Cloudflare Blog
-- [re:Growth 2026 福岡で「AWS re:Invent 2026の生成AIアップデートまとめ」を登壇しました #AWSreInvent](https://dev.classmethod.jp/articles/regrowth-2026-fukuoka-reinvent-genai-summary/) — DevelopersIO
+- [CloudFormation で SecurityGroupEgress: \[\] と書いても、アウトバウンドの全許可ルールは消えません](https://dev.classmethod.jp/articles/cloudformation-security-group-egress-empty-list/) — DevelopersIO
 - [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/) — Cloudflare Blog
-- [Claude Code v2.1.347 の主要アップデート - /eval-builder の追加と auto mode の許可プロンプト](https://dev.classmethod.jp/articles/20261215-cc-updates-v2-1-347/) — DevelopersIO
+- [AWS Organizations の Inspector ポリシーでスキャンタイプを管理し、委任管理者から詳細設定も一括設定してみた](https://dev.classmethod.jp/articles/amazon-inspector-policy-delegated-admin-configuration/) — DevelopersIO
 
 ## 公式の更新情報
 
+- [Weekly Report: Sambaに複数の脆弱性](https://www.jpcert.or.jp/wr/2026/wr261216.html) — JPCERT/CC 注意喚起
+- [AI エージェントで Amazon Redshift を診断する「Redshift APEX Skills」を公開しました](https://aws.amazon.com/jp/blogs/news/introducing-redshift-apex-skills/) — AWS 日本語ブログ
+- [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) — AWS What's New
+- [Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI](https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/) — Google Cloud Blog
 - [v1.3.0-rc1](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.3.0-rc1) — Terragrunt Releases
-- [【開催報告】 AWS 公共機関向け AX/DX MeetUp セミナー 2026 〜府省庁の垣根を越えて、AX/DX の実践知をつなぐ〜](https://aws.amazon.com/jp/blogs/news/aws-public-sector-axdx-meetup2026/) — AWS 日本語ブログ
-- [Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%](https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/) — AWS What's New
-- [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) — Google Cloud Blog
-- [Who decides whether AI-generated code is safe to ship?](https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/) — GitLab Blog
 
 ## 技術ニュース
 
@@ -41,9 +41,9 @@
 
 ## ポッドキャスト
 
-- [【ネタバレあり】ゴジラ-0.0 感想会【コンテンツ部】](https://backspace.fm/godzilla-00/) — backspace.fm
+- [#BSMAC2026 アベンジャーズ/ドゥームズデイ直前！これまでMCUを振り返ろう](https://backspace.fm/bsmac2026-avengers-doomsday/) — backspace.fm
 - [Python 3.15 and the Future of the Language](https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/) — Software Engineering Daily
 - [#131 キャリアは偶然と戦略でつながっていく。及川卓也の仕事の選び方／ゲスト：及川 卓也 さん②](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/285358ea-05d1-402d-ad12-6c7fe3087aff.mp3) — Qiita FM
 - [1063: XBOX Gatekeeping Nothing](https://syntax.fm/1063) — Syntax
-- [12インチMacBookをOmarchyで復活、富士通Kozuchi PHOTON、NVIDIA Reflex 2 ep684](https://backspace.fm/ep684/) — backspace.fm
+- [【ネタバレあり】ゴジラ-0.0 感想会【コンテンツ部】](https://backspace.fm/godzilla-00/) — backspace.fm
 

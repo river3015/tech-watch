@@ -1,10 +1,10 @@
 {
-  "collected_at": "2026-12-16T01:00:17.551890+09:00",
+  "collected_at": "2026-12-16T18:49:44.121256+09:00",
   "sources": [
     {
       "source_id": "aws-news",
       "name": "AWS What's New",
-      "new": 13,
+      "new": 19,
       "status": "ok",
       "fetched": 100
     },
@@ -18,7 +18,7 @@
     {
       "source_id": "google-cloud",
       "name": "Google Cloud Blog",
-      "new": 4,
+      "new": 7,
       "status": "ok",
       "fetched": 20
     },
@@ -39,42 +39,42 @@
     {
       "source_id": "gitlab",
       "name": "GitLab Blog",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 20
     },
     {
       "source_id": "cloudflare",
       "name": "Cloudflare Blog",
-      "new": 2,
+      "new": 0,
       "status": "ok",
       "fetched": 20
     },
     {
       "source_id": "developersio",
       "name": "DevelopersIO",
-      "new": 18,
+      "new": 12,
       "status": "ok",
       "fetched": 30
     },
     {
       "source_id": "zenn",
       "name": "Zenn",
-      "new": 14,
+      "new": 13,
       "status": "ok",
       "fetched": 20
     },
     {
       "source_id": "qiita",
       "name": "Qiita",
-      "new": 22,
+      "new": 23,
       "status": "ok",
       "fetched": 30
     },
     {
       "source_id": "hatena-it",
       "name": "はてな：テクノロジー",
-      "new": 28,
+      "new": 26,
       "status": "ok",
       "fetched": 30
     },
@@ -95,7 +95,7 @@
     {
       "source_id": "hatena-career",
       "name": "はてな：学び（キャリア）",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 30
     },
@@ -109,7 +109,7 @@
     {
       "source_id": "publickey",
       "name": "Publickey",
-      "new": 4,
+      "new": 0,
       "status": "ok",
       "fetched": 15
     },
@@ -123,14 +123,14 @@
     {
       "source_id": "jpcert",
       "name": "JPCERT/CC 注意喚起",
-      "new": 0,
+      "new": 1,
       "status": "ok",
-      "fetched": 17
+      "fetched": 30
     },
     {
       "source_id": "terragrunt",
       "name": "Terragrunt Releases",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 10
     },
@@ -158,7 +158,7 @@
     {
       "source_id": "qiita-fm",
       "name": "Qiita FM",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 177
     },
@@ -179,14 +179,14 @@
     {
       "source_id": "backspace",
       "name": "backspace.fm",
-      "new": 3,
+      "new": 1,
       "status": "ok",
       "fetched": 15
     },
     {
       "source_id": "se-daily",
       "name": "Software Engineering Daily",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 100
     },
@@ -228,7 +228,7 @@
     {
       "source_id": "syntax",
       "name": "Syntax",
-      "new": 1,
+      "new": 0,
       "status": "ok",
       "fetched": 1063
     },
