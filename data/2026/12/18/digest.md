@@ -8,9 +8,9 @@
 
 - [【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり](https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html) — はてな：テクノロジー
 - [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) — Hacker News
+- [AWS でのセキュリティインシデント対応のためのログ記録戦略](https://aws.amazon.com/jp/blogs/news/logging-strategies-for-security-incident-response/) — AWS 日本語ブログ
 - [「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児なら育てたい、障害児は嫌、が分からない」vs「健康な子が欲しいのは普通」](https://posfie.com/@nirvana_oppai/p/juZzHBb) — はてな：総合
 - [Cloudflare Workers の OIDC Bindings を試してみる](https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings) — Zenn
-- [Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】](https://qiita.com/harunatotsuka/items/760b07f35c651071b52f) — Qiita
 
 ## 企業の実践・技術ブログ
 
