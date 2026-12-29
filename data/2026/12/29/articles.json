@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "d779f74739792e5225fb8035edc4d2d752db44d65760b6979bd4a4c77dda5265",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+    "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+    "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a s",
+    "published_at": "2026-12-28T18:31:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "041dfa4ee26b6f1fc9468b637231fbdb1cb0322d5218b45b3ab3258cbc15358a",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+    "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+    "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use. With Flo",
+    "published_at": "2026-12-28T15:00:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "aws-news",
+        "name": "AWS What's New",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "71aa8cba2509b5bc9edcc62626c4eb3e5619b3ed42e9234fe70c617dab6b9437",
+    "url": "https://aws.amazon.com/jp/blogs/news/reviewing-energy-operation-decisions-with-aws-quick-for-industries/",
+    "title": "AWS Quick for industries でエネルギー運用の意思決定をレビューする",
+    "summary": "AWS Quick for industries のエネルギー向けプラグインを使い、合成データの例で、坑井の生産履歴のレビュー、原油カーゴのスクリーニング、繰り返し発生するタービン故障の優先順位付けを行う手順を紹介します。プラグインのセットアップと、チームに合わせたカスタマイズ方法も説明します。",
+    "published_at": "2026-12-28T02:06:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "aws-jp",
+        "name": "AWS 日本語ブログ",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "982ceb0380ccdf5329a82e1d311321cac6f385d0effcc31dd7f8ba5b2dee431d",
+    "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+    "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+    "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints . From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our ente",
+    "published_at": "2026-12-28T08:00:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "google-cloud",
+        "name": "Google Cloud Blog",
+        "category": "official"
+      }
+    ]
+  },
+  {
+    "id": "779010b640351516a52555c535ec694facd98424276082bd444b7a0abc08371b",
+    "url": "https://dev.classmethod.jp/articles/gcp-terraform-plan-least-privilege-github-actions/",
+    "title": "Google Cloud の terraform plan 用の権限を絞ってみた（GitHub Actions + Workload Identity 連携）",
+    "summary": "",
+    "published_at": "2026-12-29T02:25:13+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "e6251ead0451c8f235ac843844ca5a443edd7e7d9dcdb96d82425f8ff80d4a93",
+    "url": "https://dev.classmethod.jp/articles/snowflake-app-runtime-role-viewer/",
+    "title": "【Snowflake】App RuntimeでSnowflakeのロール階層と権限を見るWebアプリを作ってみた",
+    "summary": "Snowflakeのロール管理が複雑になってきた方へ。ロールの階層・権限・ユーザーへの付与をまとめて見られるビューアを、App Runtimeで構築してSnowflake内で動かしてみました。ロール設計の見直しや権限の追跡が、SHOWコマンドを何度も実行する手間なくできます。",
+    "published_at": "2026-12-29T00:00:26+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "112508270c6a73667f11821ea08ae3e8cdf222e5099161394fe2430ea8d24e18",
+    "url": "https://dev.classmethod.jp/articles/multi-party-approval-primary-email/",
+    "title": "[アップデート] AWS Organizations 管理アカウントのルートユーザーを保護機能が追加され、ルートユーザー以外でのメールアドレス変更操作 ＆ マルチパーティー承認チームでの承認フローを導入できるようになりました",
+    "summary": "多分このあたりとルートアクセス管理機能で、Organizationsのルートを保護するのが良いのかな",
+    "published_at": "2026-12-28T21:30:12+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "b89920a5c57528873271174b8923e0c36e8ce48fca605b66bdf28ae80ca35ae6",
+    "url": "https://dev.classmethod.jp/articles/20261229-aws-reinvent-2026-biz222/",
+    "title": "[レポート] AWS Quick でチームとエージェントが共同作業 ― Quick Docs、Flows、マルチエージェント #AWSreInvent",
+    "summary": "AWS Quick なら、文書の作成から定型業務の自動化まで、チームと AI エージェントが 1 か所で進められます。re:Invent 2026 で紹介された Quick Docs（プレビュー）、Flows、マルチエージェントの特長を、請求書処理や法務確認のデモを交えて解説します。各機能の提供状況も整理しました。",
+    "published_at": "2026-12-28T17:02:40+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "839397c6050c757d1f3bb55c867068cc6334bd5acc59ae6e99515bcf3f3bd752",
+    "url": "https://dev.classmethod.jp/articles/agentcore-harness-data-pipeline-failure-triage/",
+    "title": "AgentCore harnessでデータ取り込みの失敗調査を自動化してみた",
+    "summary": "データパイプラインの障害を自動調査するAI agentを構築してみました。Amazon Bedrock AgentCore harnessを使い、売上データを読ませずに、実行履歴やファイル一覧から障害の重大度を判定させています。",
+    "published_at": "2026-12-28T13:54:05+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "0fd0ae3ae343caf8355505fb292a8176c281b98fbc5762baf571c5f36fd41b10",
+    "url": "https://dev.classmethod.jp/articles/subaru-zendesk-contactcenter-contact-attribute/",
+    "title": "Zendeskコンタクトセンターで、着信した電話番号ごとにチケットのドロップダウンを自動選択してみた",
+    "summary": "着信した電話番号ごとに、Zendeskコンタクトセンターのチケットのドロップダウンフィールドを自動で選択してみました。Amazon Connect Customerのフローで設定したコンタクト属性を、チケットフィールドに紐づけています。",
+    "published_at": "2026-12-28T12:53:59+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "4c9702b82c35a9e921c65f862c99e28934fa18e290b3df233177caf30cc31e0f",
+    "url": "https://dev.classmethod.jp/articles/202612-update-iam-identity-center-multiple-idps/",
+    "title": "[アップデート] AWS IAM Identity Center が複数の外部 ID プロバイダーをサポートしたので、Entra ID に加えて Okta を連携してみた",
+    "summary": "AWS IAM Identity Center が複数の外部 ID プロバイダーをサポートしました。Entra ID を連携済みの環境に Okta を追加し、サインインの挙動を確認しました。",
+    "published_at": "2026-12-28T09:57:57+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "6274d79d274f97deebad89a528611d70e69722826116795a86049b205f4888c8",
+    "url": "https://dev.classmethod.jp/articles/gotanda-first-year-retrospective/",
+    "title": "入社約1年を振り返ってみた",
+    "summary": "入社約1年の振り返りとして、広島での登壇について、書かせていただきました。",
+    "published_at": "2026-12-28T09:08:59+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "7f7e7c5b72a2736c9d4642c5b9c978b7306bee67dd14e9fa4a9c8a7f76d1fd43",
+    "url": "https://dev.classmethod.jp/articles/hasuto-claude-code-approval-fatigue-hand-grip/",
+    "title": "Claude Code の承認疲れを、筋肉の疲労に変えてみた",
+    "summary": "Claude Code の承認が続くと、脳が疲れますよね。それなら、その疲れを筋肉に回せば、筋トレもできて一石二鳥では？ そう閃いて、ハンドグリップを握らないとコマンドが通らない装置を、作ってしまいました。",
+    "published_at": "2026-12-28T09:02:14+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "56c96fe45be469840a23683e2e266f40748942ac4d9a8ddccc86dd99dcece617",
+    "url": "https://dev.classmethod.jp/articles/claude-3d-builds-double-energy-drink-headset/",
+    "title": "Claude 3D Buildsでダブルエナジードリンクヘッドセットを作ってみた",
+    "summary": "Claude 3D Buildsと3Dプリンターで、エナジードリンクを2本同時に飲めるヘッドセットを作りました。モデルの作成から印刷、組み立てまでの流れと、実際に使ってわかった改善点を紹介します。",
+    "published_at": "2026-12-28T08:30:16+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "8a66d6c3ba05b18e02cb4f5162a528f718042746277f294544088f0e2d3ff960",
+    "url": "https://dev.classmethod.jp/articles/claude-enterprise-artifacts-org-sharing-off/",
+    "title": "Claude Enterprise でアーティファクトの「組織全体での共有」をオフにしても、チャットとプロジェクトは共有できるのか検証してみた",
+    "summary": "Claude Enterprise でアーティファクトの「組織全体での共有」をオフにすると、チャットやプロジェクトも共有できなくなるのか検証しました。制限されるのはアーティファクトだけで、チャットとプロジェクトは引き続き組織の全員に共有できました。",
+    "published_at": "2026-12-28T08:02:35+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "397392080c3be701338704bd20e355a8c32f767e8ae4b6ad7f5747862b65e1b9",
+    "url": "https://dev.classmethod.jp/articles/agentcore-gateway-header-size/",
+    "title": "【小ネタ】AgentCore GatewayからLambda関数URLを呼び出したときに発生した413エラーの原因はヘッダーサイズだった",
+    "summary": "AgentCore GatewayからLambda関数URLを呼び出すと413エラーになり、その原因はヘッダーサイズでした！",
+    "published_at": "2026-12-28T07:50:19+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "55d198fe95e93e5f12d938f4995f17bd0c82b997352a0abc49bd577bbd03fd61",
+    "url": "https://dev.classmethod.jp/articles/ai-builders-day-2026-mcp-server/",
+    "title": "【資料公開】AI Builders Day 2026で「AIエージェントを作るつもりがMCP Serverを作っていた件」というタイトルで登壇しました！",
+    "summary": "AI Builders Day 2026の登壇で使用した資料を共有します！",
+    "published_at": "2026-12-28T07:49:42+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "fe5886914accab14799cd8ebf5198d772795bac1da7d39977b59fe2fb8d69cfe",
+    "url": "https://dev.classmethod.jp/articles/securityhub-fsbp-remediation-fsx-1/",
+    "title": "【Security Hub修復手順】[FSx.1] FSx for OpenZFS ファイルシステムでは、タグをバックアップとボリュームにコピーするように設定する必要があります",
+    "summary": "AWS SecurityHub 基礎セキュリティのベストプラクティスコントロール修復手順をご紹介します",
+    "published_at": "2026-12-28T06:37:02+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "52de4ab44e18ab37416620b7d2c8203e95e0a9a5f749c69cb3dd54e0070d43a2",
+    "url": "https://dev.classmethod.jp/articles/argocd-private-repository-deploy-key/",
+    "title": "Argo CDがプライベートリポジトリを読めなくなったので、Deploy Keyで直してみた",
+    "summary": "リポジトリをプライベートにしたらArgo CDが読めなくなり、Deploy KeyとSealed Secretsで直しました。その手順と、直したのに画面でエラーが出るときの対処法を紹介します。 アプリは動き続けるため、2週間ほど気づけなかった話も書いています。",
+    "published_at": "2026-12-28T06:35:31+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "3d7b20fa23075368422db4d616c0d8cfed4526458033b048b409eb1d65c8a82b",
+    "url": "https://dev.classmethod.jp/articles/20261228-reinvent2026-biz220/",
+    "title": "[レポート] 業界特化の AI ワークスペース「AWS Quick for industries」と 3M の 90 日間の導入事例 #AWSreInvent",
+    "summary": "AWS Quick for industries は、金融やライフサイエンスなど 7 業界向けのエージェント、スキル、コネクタを提供する新機能（プレビュー）です。コードを書かずに設定できる業界別テンプレートと、3M が AWS Quick を 90 日で物流業務に展開した事例を re:Invent 2026 のセッションから紹介します。",
+    "published_at": "2026-12-28T05:33:40+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "41b474b7213f06dee7b5c60c878c97dcd4290c24cd185234c950e11bb8633667",
+    "url": "https://dev.classmethod.jp/articles/20261228_mbt_copilot_minutes_of_meeting/",
+    "title": "M365 Copilotで議事録を作ってみた",
+    "summary": "M365 Copilotで会議の録音データと写真から議事録を作成してみました。AIとのやり取りを通じて、文字起こしから完成まで約10分で実現できた実際の流れをご紹介します。",
+    "published_at": "2026-12-28T05:33:36+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "04ca9e13773c6435e64a1e4ca43763b40c2264fd953d7b9ac553f96cf31aa5fd",
+    "url": "https://dev.classmethod.jp/articles/kirocrew-computeuse-createec2/",
+    "title": "Kiro Crew のコンピューター使用を有効にして、エージェントに Mac の画面操作で Amazon EC2 を作成させてみた",
+    "summary": "どの程度使えるのか確認してみた",
+    "published_at": "2026-12-28T05:04:41+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "d9aec2222643f2a529700fef4e313360db132e414f7d9ac565a2a181cf6c4495",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-s3-metadata-glue-data-catalog-empower-ai-agent/",
+    "title": "[レポート]S3 MetadataとGlue Data CatalogでS3のデータに意味を持たせ、AIエージェントの回答を信頼できるものにする方法を学ぶ #AWSreInvent",
+    "summary": "re:Invent2026のセッション『Know your data: discovery, context, and AI agents in Amazon S3』を視聴しました。S3上のデータをAIエージェントが正しく活用するために、S3 Metadata・Glue Data Catalog・AWS Contextの3層で整備する例について学んだ点をご紹介します。",
+    "published_at": "2026-12-28T04:42:13+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "138a61e02c7bbc35b1c9154b64a06f6ce6612541d5e8e8032a820aef7db5a060",
+    "url": "https://dev.classmethod.jp/articles/released-awsume-rs-alternative-to-awsume/",
+    "title": "スイッチロール用の便利ツールAWSumeがメンテナンスされなくなったのでRust版の代替ツールを作ってみた",
+    "summary": "愛用していたAWSumeがdeprecate扱いとなったため、Rust版を実装・公開しました。 AWSumeの移行先に困っている方がいれば、候補として検討して頂けると嬉しいです。",
+    "published_at": "2026-12-28T04:12:35+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "92515ed2ac6108442005be08d1ad792ec669b890d15754b595f6b750e49eaba9",
+    "url": "https://dev.classmethod.jp/articles/opencode-v2-6-7-updates/",
+    "title": "OpenCode v2.6.7 の Persistent モードはオープンウェイトモデルでも使えるのか確認してみた",
+    "summary": "OpenCode v2.6.7 の Persistent モードがオープンウェイトモデルでも使えるのか気になったので確認してみました。",
+    "published_at": "2026-12-28T03:25:36+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "developersio",
+        "name": "DevelopersIO",
+        "category": "engineering"
+      }
+    ]
+  },
+  {
+    "id": "7a5de46094d7a4c4109bd18d8a757fb9390056fc78e03dc324733f1856d30850",
+    "url": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
+    "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
+    "summary": "私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異なる。 ことの発端と時系列は、以下のとおりである。 アイスとメモリの対応は、次の",
+    "published_at": "2026-12-28T23:00:05+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "6de99e5ea1a3fd9a1d843efaadb5cde9ba493081b2061f9d1d18235019eec072",
+    "url": "https://zenn.dev/tikedash/articles/3b46fbb542f949",
+    "title": "守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した",
+    "summary": "IPAのAIセキュリティ短信2026年12月号によると、AIツールを使った攻撃で悪用されているのは、以前からある弱点です。対策として挙がっているのも、外部露出の削減や認証情報の保護といった基本の徹底です。 この記事では、短信にある3つの対策をもとに、自チームのアプリの構成を見直しました。すると、すでにできていることと、次に手を入れるところがはっきりしました。見えてきたのは、複数のアプリで共用している認証情報です。共用をどう扱うかを、改めて考えるきっかけになりました。 IPAの",
+    "published_at": "2026-12-28T23:00:05+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2e30cefae4a8f0c7c3adcff6b39996280b5e391e21f1ab6858909496fcea6900",
+    "url": "https://zenn.dev/herosoundiy/articles/96fcd2c266f74b",
+    "title": "WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった",
+    "summary": "画面とロジックを HTML/CSS/JS で 1 回だけ書いて、Android は Kotlin の WebView、iOS は Swift の WKWebView で包む。そういう構成で、音楽が流れるアプリを作っています。 このアプリに「画面を消しても音楽が続く」を入れようとしたら、同じ のコードが、Android と iOS でまったく違う理由で止まりました。 Android：1 曲目の終わりで止まり、次の曲が始まらない。原因は、音を鳴らす権利（オーディオフォーカス）を背",
+    "published_at": "2026-12-28T22:09:52+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "84450cd116723ac64142c02298b61c07379c6e46d54c9a629a1ea71c5592f9cb",
+    "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
+    "title": "重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる",
+    "summary": "AIと言っても普通のチャット以外してきませんでした。 学習やタスク消化のほとんどを自分の手でやりくりしていたので、どうにもAIをうまく使える気がしませんでした。 さすがにチャットしかできないレベルでは今後の成長が危ういと思い、重い腰を上げてAIを勉強したいと思い始めました。 今まで食わず嫌いしていたので、とりあえずやってみます。 SKILLを作ってみて使えるようになるのを第1ゴールとしました。 学習段階で使用制限のあるAIを使うのは怖かったので、なるべくローカルLLMで練習で",
+    "published_at": "2026-12-28T11:45:19+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "18a9a7b0a01a0775007ff7150f197f30170f6f2106e5e2bf07932a5a01646abd",
+    "url": "https://zenn.dev/betoneto/articles/1b889f15b82c84",
+    "title": "SNSの隅に小さな広場を作った話",
+    "summary": "はじめまして。Nostrクライアント nokakoi を作っている、betonetoです。 nokakoiは、タイムラインが指の下でずれないことや、コンパクトで軽快に読めることを大事にして作ってきたWebクライアントです。そこに最近、「うろうろ」という小さな広場を追加しました。投稿するとキャラクター（うろびと）が吹き出しを出し、リアクションすると相手に近寄り、ジャンプしたり、踊ったり、雪の日には雪玉を投げたりします。アイテムを拾って着替えたり、コインを集めたり、βテスト広場で",
+    "published_at": "2026-12-28T07:01:26+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2be2072ddf7c4b94c04c3e7c456ffc977fec995112aa62de6bc716784e62344a",
+    "url": "https://zenn.dev/catatsuy/articles/ae2dcf867e7404",
+    "title": "LLMを使って自分専用の推薦システムを作る",
+    "summary": "自分がやっているPodcast「八百万のOSS」で、rss-curatorという自作OSSについて話しました。実装や運用についてはこちらで詳しく解説しています。 rss-curatorは、技術ブログのRSSを購読し、新着記事をLLMで評価して、自分が読む価値があると判定された記事だけをSlackに通知する仕組みです。 元々自分は海外の技術ブログをRSSで購読していたのですが、英語の記事を読んだ後で、特に自分が読む必要のない記事だったことに気づくケースが結構ありました。記事を読",
+    "published_at": "2026-12-28T05:57:46+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1fc0ab8f65e1986cfe4f0ab33a6a5ba9972c488babde15594449a12d74a29818",
+    "url": "https://zenn.dev/dmmdata/articles/854ae68ba526d9",
+    "title": "検索レコメンドの事業貢献をどうやって実感してもらうか",
+    "summary": "この記事は DMM Data Blog Advent Calendar 2026 の25日目の記事です。 DMM で検索レコメンドチームの EM をしている西潟です。 コンテンツ配信サービスを成功に導く検索レコメンドの作り方 導入編 で，検索レコメンドのチューニングから，その成果を社内で主張するためのスキームに至るまで課題が山積みだという話をしました。今回はこのうち，社内でどうやって成果を主張しているかについて，もう少し具体的に書いてみようと思います。 DMM では複数の事業",
+    "published_at": "2026-12-28T00:00:06+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "523b47df334ec458e8bc197fafe4fabdc073bbc59e1ff062249996e6bb122248",
+    "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+    "title": "AI駆動開発を行うためのタスク管理方針",
+    "summary": "AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 モデルの制作 モデルをカメラの映像として投影する仕組みの追加 モデルのプレビュー機能の実装 ところがセッションが増えると、どのタスクが今動いていて、どれとどれが同じファイルを触るのかを人の頭で追い切れなくなります。要件だけを書",
+    "published_at": "2026-12-27T15:00:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "zenn",
+        "name": "Zenn",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a20f9a17a8f835cd181758b719d88d75ef380debf768f0142131c6acf1eee7bd",
+    "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
+    "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+    "summary": "",
+    "published_at": "2026-12-28T02:04:48+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "6928e5facccf13fe1db7718dbcc817fbeaa6c173e61bc22ceee606602190b112",
+    "url": "https://qiita.com/bisketoriba/items/732b2203943f3b92fc32",
+    "title": "データ指向アプリケーションデザインを読んでみた！",
+    "summary": "",
+    "published_at": "2026-12-28T17:13:27+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1acc856b715bf7d787646643cabdd35836899000a4aabc40adf1ca62e169b76b",
+    "url": "https://qiita.com/ckw-1227/items/9befcd50af492e0d0518",
+    "title": "イベント会場で個人開発アプリログをスマホから見たいとき ～ Cloud Firestore × Firebaseでつくるスマホ向けログビューア",
+    "summary": "",
+    "published_at": "2026-12-28T01:08:47+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a43d4e725813b20549d22120921e6132f4cfb633a195cc5d1022c92fdd5b04a6",
+    "url": "https://qiita.com/ryu0947/items/8db53695f3cd26b094d8",
+    "title": "【React】レンダリングとmemo・useCallbakで再レンダリングを防ぐ方法",
+    "summary": "",
+    "published_at": "2026-12-27T22:18:51+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "66e51442e72a3eb6cef1f9723cfbb7550dd2800116a62b0b371feed9e976172b",
+    "url": "https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d",
+    "title": "Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.",
+    "summary": "",
+    "published_at": "2026-12-28T17:37:07+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "aa40dabd6ba688e92137a1b1ace4b87132f08c6507275285a43f57086a3ac0f8",
+    "url": "https://qiita.com/kai_kou/items/8b77521ec9472d44c79d",
+    "title": "GitSpawn入門、悪意ある.gitがAIエージェントに勝手にコマンドを実行させる",
+    "summary": "",
+    "published_at": "2026-12-27T16:09:27+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "214e9751992a0c3c7cde0df34b7f385b8cde9ece1ad6d7d7575fa9a937a71670",
+    "url": "https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c",
+    "title": "2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い",
+    "summary": "",
+    "published_at": "2026-12-28T05:08:10+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      },
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a9daa62166486721f80ab80ffd48768e5c14b4943257e62ddef662c53fd86e6b",
+    "url": "https://qiita.com/itlicense/items/f51a39bc73c9944a57e4",
+    "title": "Claude Codeのバグ修正、「同じ原因の不具合も直して」と足すだけで結果が変わった【288回検証】",
+    "summary": "",
+    "published_at": "2026-12-28T07:38:11+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "57d663fba4cb6378e4b714c17588ffd0df488c0a74cf053c36846202548af7ea",
+    "url": "https://qiita.com/nagi-0106/items/c0cb891ea9d84fa1851e",
+    "title": "Tailwind CSSのクラス名を動的変更に対応させたいときにやるべきこと",
+    "summary": "",
+    "published_at": "2026-12-28T16:14:48+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "03369d514e5c92b4d61d879ca1814dd45f49b90e7e7f5d8835e620693964e714",
+    "url": "https://qiita.com/AyakoKawasaki/items/fbc235816208641fbf85",
+    "title": "人間中心専門家の私が、プロダクトオーナーになってユーザーを見失った話 ― 立場が変わることで失われる俯瞰性",
+    "summary": "",
+    "published_at": "2026-12-28T12:23:46+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ee6e8b48c79dd8d698141b3338eca37d2f0b379e574a96ab292318079339ed1f",
+    "url": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356",
+    "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
+    "summary": "",
+    "published_at": "2026-12-28T15:18:27+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "650156a916db1e4d2ee2a10bef4dad86af7517e2b7e6a089576fec7550395dd3",
+    "url": "https://qiita.com/naoyukiyamax/items/e963bed1ed0e4e04b0fc",
+    "title": "レビューしてくれる人がいない現場で、AIが書いたものをどう検収するか",
+    "summary": "",
+    "published_at": "2026-12-28T13:24:44+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b5ce553732ee249d2bc87c8e8825f97cac8a99bf6080c3c63c04dc513c8b4d26",
+    "url": "https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b",
+    "title": "AIに自動テストを書かせたら「全部緑」なのに半分アウトだった話と、手抜きを防ぐプロンプト",
+    "summary": "",
+    "published_at": "2026-12-28T17:13:21+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b5669be50e80fcbe6c022ce20d11ece98d68b358702c82e9620b9948dca415c4",
+    "url": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521",
+    "title": "AWS Ops Agent の GitHub 連携エラーは AWS 側の不具合だった ～修正済みなので登録し直せば使える～",
+    "summary": "",
+    "published_at": "2026-12-28T20:17:48+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a7e31839626235b34277e56ebd3cc6ff5621d079fc85747c72b437c9464a5273",
+    "url": "https://qiita.com/gataca27/items/026af270ef8d7a194be0",
+    "title": "Claude Codeの作業を新しいチャットに引き継ぐ方法：作業状況をファイルに書き、/handoffと/resume-workで続ける",
+    "summary": "",
+    "published_at": "2026-12-28T20:58:46+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "28b9c8d12f981349f6ba532c72c8506253e604503df8f073383cfdbc740809d2",
+    "url": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5",
+    "title": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
+    "summary": "",
+    "published_at": "2026-12-28T20:58:46+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "42e1ddd9355f7f3be660ef9da8710851fa6657b48a43a97351d75d1760c41513",
+    "url": "https://qiita.com/kikuyuta/items/78c3219e75e16bc51088",
+    "title": "はじめてね AtomVM(11) M5Stack の重い計算を Giocci で Mac に飛ばす",
+    "summary": "",
+    "published_at": "2026-12-28T00:19:22+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ada25fc456e1ab3592c6b8f243a1f0a7e0169866b915ae0cc3cbf180b287ab92",
+    "url": "https://qiita.com/o68606007/items/3beb41cfddd11b46f084",
+    "title": "凝集度と結合度の観点から、過去に書いたコードを考えてみた",
+    "summary": "",
+    "published_at": "2026-12-26T23:05:01+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4d23fb9e48f2c74bde21f8cbf89664fc4f579802c616dc0fa41efea5109f3dda",
+    "url": "https://qiita.com/kooohei/items/2589c767463ec8570fdb",
+    "title": "LLMベンチマーク入門（後編） ～P50・P95・P99から実運用の性能を読み解く～",
+    "summary": "",
+    "published_at": "2026-12-28T17:51:05+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "50ba1e391c636691a0f0d9b752f7fc778f7c460daf2538057a784529307802b0",
+    "url": "https://qiita.com/hiroshi_buildup/items/a480660fa88928ff5651",
+    "title": "【React Router】useNavigateでボタンを押したときにページ遷移する方法",
+    "summary": "",
+    "published_at": "2026-12-28T18:07:14+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1f3edacf21b56ca97e6848c2ba16418aa0b173deaffbc722533dacb9e3fd001f",
+    "url": "https://qiita.com/keikeigo/items/71dbd0cf21c521103522",
+    "title": "「This Worker does not exist yet, so secrets cannot be set in advance with `cf workers secrets update」の解決方法",
+    "summary": "",
+    "published_at": "2026-12-28T19:24:45+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1117bf21de4acd2840473a45913da07b9deefde71b0442a2a0d2e07069529c68",
+    "url": "https://qiita.com/Guihakka2/items/02a01047e5f2d1bce116",
+    "title": "CodeRabbitの指摘を「テスト」に翻訳する：OSSの家計簿PRで見つかった日付・集計・キャッシュの落とし穴",
+    "summary": "",
+    "published_at": "2026-12-28T11:31:35+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "1a40e47490f0f9245743c85d235034a06f2ca43d95547ddee2a55ba3412d86e2",
+    "url": "https://qiita.com/tukinyanJP/items/ba5f0ce8ade83b7754b0",
+    "title": "小学生が書く、小学生でも分かる【GC】",
+    "summary": "",
+    "published_at": "2026-12-28T19:12:04+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita",
+        "name": "Qiita",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "8f314469c04cadad4f389e8952f44f7646309290de683e55e2c2bc0742105cab",
+    "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
+    "title": "これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博",
+    "summary": "人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。 AI革命はしばしば産業革命に匹敵すると言われる。しかし、産業革命の前も後も、何を発明するかを考え、法律を制定し...",
+    "published_at": "2026-12-28T13:54:15+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "087d42bc876761bf31fe454e7f89b149790cce357622dd50574b26649fb86a70",
+    "url": "https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/",
+    "title": "中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）",
+    "summary": "中学校の授業向けの3D CAD「JKCAD」を、ブラウザで無料で使える。作者は茨城県の公立中学校の技術科の教員、川俣純氏だ。川俣氏は2026年12月20日に、GitHubでJKCADを公開した。 JKCADの本体はHTMLファイル1つだ。インストールとログインは必要ない。端末への保存後は、オフラインでも作図と保存ができる。 立体の作図で...",
+    "published_at": "2026-12-28T05:58:10+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0680a775debea82c02c16fb4b13b4c9ab7b1d612e362d0ae3c2348f5d6801dcf",
+    "url": "https://cookpad.com/jp/recipes/19944624?ref=cookpad_news",
+    "title": "プロの味！簡単にして激ウマな豚汁の秘密 by こじまぽん助【分子調理学研究家】",
+    "summary": "食材 豚バラ肉 300g ごぼう 1本 にんにく 1片 生姜 1かけ 玉ねぎ 1個 にんじん 1本 大根 1/3本 こんにゃく 1枚 調味料 サラダ油 大さじ2 和風だし 小さじ2 料理酒 150ml みりん 大さじ2 水 ひたひた(500mlを目安に) みそ 大さじ2程度",
+    "published_at": "2026-12-28T15:25:57+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c117ad629a036a6d46d56a0531b8482d808563b49c425297f16e4cd871794d44",
+    "url": "https://japan.cnet.com/article/35257116/",
+    "title": "デジタル庁、個人情報約6.1万件が漏えいか マイナポータルとは別件",
+    "summary": "デジタル庁は12月28日、政府機関向けのファイル共有サービスから、職員や業務に関わった事業者らの個人情報約6万1000件が漏えいした可能性があると発表した。11月に公表していたファイル漏えいの可能性に関する続報で、同庁が12月25日に公表したマイナポータルの電子申請システムなどへの不正アクセスとは別件だ。",
+    "published_at": "2026-12-28T22:01:58+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "da169e62f624ff01a7cb4f3f52914636c2d9b542840a4d0b62b2e9e1de07dacb",
+    "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+    "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
+    "summary": "こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージ...",
+    "published_at": "2026-12-28T10:29:56+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      },
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a3c20c41484a191704394f08c0423ad57d55291aaa421ebc3bd7a381641979f8",
+    "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+    "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+    "summary": "米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式...",
+    "published_at": "2026-12-29T03:07:07+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9eb6c801cdcefa5b2fb55c26ddd3aba53ee843d03a82535d03d9577917ba339d",
+    "url": "https://zenn.dev/15/articles/1899635124a266",
+    "title": "デザインシステム・ガイドライン集 2026",
+    "summary": "個人用メモ。 提供している会社の知名度が高いものはだいたい全部入っていると思います。 逆にデザインシステムが有名でも会社自体の知名度が日本で低いものは入れてないです。 デンソーとか Francfranc とか、IT 企業でないものは入れるか迷い中。 プラットフォーム系 Apple ヒューマンインターフェイスガイドライン [...",
+    "published_at": "2026-12-28T08:20:14+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ebf3825ea7bc6630fb14914542d8846e334c6396b7c4e074e462fd5741152192",
+    "url": "https://voluntas.ghost.io/jisaku-ime/",
+    "title": "自作 IME に切り替えた",
+    "summary": "まず先に書いておくとこの自作 IME は残念ながら OSS としては公開せず自分専用です。そもそも IME は個々人が好きに作ればいいと思ってるからです。 さて、自分は長年 ATOK ユーザーなのですが、正直に言って変換結果が残念なことが多いなと感じていました。ただ他になにかいいのがあるわけではないので、正直に言うと...",
+    "published_at": "2026-12-28T11:46:28+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "670543cd8546c2ea5fbc0aee4ee8fc3e8b83513003be8bfbaa4a7b7cf07ae1c9",
+    "url": "https://www.watch.impress.co.jp/docs/news/2168675.html",
+    "title": "LINE MUSICに不正アクセス “使っていない人”も被害",
+    "summary": "",
+    "published_at": "2026-12-28T14:57:20+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b56f52eeaeb8532c4b6fe10ef0f4ef4470f0e09034766de49ff09bddbb95d7e5",
+    "url": "https://togetter.com/li/2791294",
+    "title": "「個人情報漏洩は何もデジタル情報上だけでは無いことを改めて肝に銘じて下さい」大掃除で段ボール捨ててると思うんですが、多くの方が送り状を張りっぱなしのまま",
+    "summary": "事務@ガンスチャアク使い @dere_jim ホムセン従業員からお知らせです。 みなさん大掃除で段ボール捨ててると思うんですが 想 像 よ り も 遥 か に 多 く の 方 が 送り状(送り&届け先の個人情報満載)が張りっぱなしのまま捨てられてます。 個人情報漏洩は何もデジタル情報上だけでは無いことを改めて肝に銘...",
+    "published_at": "2026-12-29T01:20:29+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "e3df2d5f373fd6125eec1732d681c0629957fa7baa1542f45a3c5b158ef2f056",
+    "url": "https://product.st.inc/entry/2026/12/29/114618",
+    "title": "Ruby の Ractor がすごくよくなったご報告（2026） - STORES Product Blog",
+    "summary": "テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田です。Ruby インタプリタの開発をしています。 Ruby 4.1 がリリースされました。本稿では Ruby で並列処理を行うために導入された Ractor について、その大きな改善について、主に内部実装の改善についてご紹介します。 ポイント： Ractor が使えるよう...",
+    "published_at": "2026-12-29T02:52:34+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ebed0baba012e1c9e3da0c5b3820e9b0122a707139c3f35d46cd29a77ebc57a5",
+    "url": "https://sin1.studio/electronic-parts-3d/",
+    "title": "電子部品の3Dデータ 303種 (STEP / STL)",
+    "summary": "秋月電子通商で買える部品を中心に、合計303種 (うちM5Stack公式データ64種)。ケースや治具の設計に使えるSTEPとSTLを、無料で配布しています。M5StackはSTLと3MFです。 最終更新 2026-12-282026-12-28マイコンボードやモーターなど23種と、M5Stackの公式データ64種を追加して、合計303種に2026-12-28検索できるこのカタ...",
+    "published_at": "2026-12-28T07:00:34+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "36b2924ecc6f772aacc58922668dca711e49d8e5586a21f67979f50f7a43e7e5",
+    "url": "https://blog.takuros.net/entry/2026/12/06/184945",
+    "title": "AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい",
+    "summary": "AWS re:Invent 2026(11月30日〜12月4日、ラスベガス)に現地で参加し、キーノートを5本聞きました。発表の全体はAmazonのニュースまとめにあるので、この記事では、これまで書いてきた本とつながる発表だけを取り上げます。推測や私の受け取り方も混ざるので、登壇者の話と私の解釈は分けて書きます。 「作る」から「本番...",
+    "published_at": "2026-12-28T17:33:28+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "fe6a16e0c474abe0b7da5cb97176d4dec0530a9483bdd08aca71eca494a17c7a",
+    "url": "https://fabscene.com/new/make/electronic-parts-216-3d-models-akizuki-step-stl-free/",
+    "title": "個人が電子部品216種の3Dデータを無料公開、秋月電子通商の取扱品が中心 - FabScene（ファブシーン）",
+    "summary": "電子部品216種の3Dデータが2026年12月27日、GitHubで無料公開された。対象の中心は秋月電子通商の取扱品だ。作者のsin1n24氏は個人工房「sin1’s studio」を運営している。 データの形式はSTEPとSTLの2種類だ。STEPはCADでの設計向け、STLは3Dプリントと画面表示向けとなる。sin1n24氏は公開済みのデータシートやカタログ...",
+    "published_at": "2026-12-28T09:10:43+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "aa18c33cfc0d10b57c0197c57a853faacad6d609f9971a2e5ae93f67a48073ff",
+    "url": "https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load",
+    "title": "大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか - サーバーワークスエンジニアブログ",
+    "summary": "こんにちは。 アプリケーションサービス本部、DevOps 担当の兼安です。 今回は GitLab のお話です。 はじめに 本記事のターゲット 検証環境 検証結果 指標の見方 検証の方法 LFS の設定 proxy_download: false でバイナリの通信経路を分離 .gitattributes で LFS の対象を決める 測定結果の詳細 読み取れること 既存リポ...",
+    "published_at": "2026-12-28T13:08:40+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c1cdc89625fe83af7a2ffffc369b473c3f7d89e4237dcb28bcc7381e11b80384",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
+    "title": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
+    "summary": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来：ITのいまを支えるOSの現在地（1/3 ページ） 一人の大学生の趣味のプロジェクトとして始まった「Linux」は、今やクラウドやスーパーコンピュータ、スマートフォン、社会インフラを支える存在となった。誕生から35年を迎えたLinuxは、どのような進...",
+    "published_at": "2026-12-28T00:06:47+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "ae9fa9f2ee50f5b099bbef93a80c322302e81dcae946fa5a955eef3b1ce14881",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168556.html",
+    "title": "2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研",
+    "summary": "",
+    "published_at": "2026-12-28T07:11:21+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "639e7ad0c9063d4c6875f70b6bcff8dc6f1f48beb52361e941da2c7b47fa59ab",
+    "url": "https://github.com/sin1n24/electronic-parts-3d",
+    "title": "GitHub - sin1n24/electronic-parts-3d: 電子部品 合計303種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (M5Stack/ is MIT)",
+    "summary": "カタログページで探す 名前・型番・秋月コードで検索でき、3Dで回して見られます。 版 1.14.0 / 2026-12-28 / 単位 mm 合計 303 種 (うち M5Stack 公式データ 64 種) の3Dデータです。 秋月電子通商で買える電子部品を中心にした 239 種 (秋月コード 244 件、形状ファイル 264 種) を、公開されているデータシートやカタ...",
+    "published_at": "2026-12-28T07:01:33+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "64435da1039d032c8f2d31eb0a8b4f37f3caf1e656950494435b1f74afdfa455",
+    "url": "https://x.com/studio_yebisu/status/2137349136320229473",
+    "title": "StudioYebisuさんはTwitterを使っています: 「Anthropic再び海外で炎上中 普段いちばん高いところから「AIの安全性」「透明性」を説教してくるAnthropicが、課金ユーザーのPCに暗号化スキャナーを黙って仕込んでバレたの、今年一番きれいな特大ブーメランだと思う。 発覚の経緯がまずロックすぎる。」 / Twitter",
+    "summary": "",
+    "published_at": "2026-12-28T06:28:28+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "109d038d429dbb5daeb3ba81fc48e357eab7519754e5a6d3e52e579340e476c2",
+    "url": "https://gigazine.net/news/20261228-canva-ai-report/",
+    "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+    "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 Cut...",
+    "published_at": "2026-12-28T11:17:32+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b1624843f9c5f8c7c29275f36f6842de1e1fb91398bc6e16ffc84279508e8c07",
+    "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+    "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+    "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 WARNING: if you have been using Opus 5.6, ...",
+    "published_at": "2026-12-28T12:01:45+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "19b4f03e7a4decead6ac0fef26f4da52fe5da28c5ef8a7b9eaa5e3d5d6f9a589",
+    "url": "https://engineer.crowdworks.jp/entry/2026/09/07/100000",
+    "title": "MySQLのメタデータロック待ちで障害発生…再発防止策を仕組みに落とし込むまで - クラウドワークス エンジニアブログ",
+    "summary": "クラウドソーシングサービス「クラウドワークス」（crowdworks.jp）のエンジニアをしている原です。 今年で新卒3年目になりますが、先日初めて自分のデプロイが原因でサービス障害を引き起こしてしまいました。現在はその再発防止策を策定し、運用に乗せるべく動いているところです。 この記事では、今回の障害の技術的...",
+    "published_at": "2026-12-26T21:56:47+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "651f81fc60faad23e5c84f2534df902c51eb5082228d7993eeb1b5babc740765",
+    "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+    "title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
+    "summary": "",
+    "published_at": "2026-12-28T06:08:50+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-it",
+        "name": "はてな：テクノロジー",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "4ec4722ca09a020f378d61f3241862ee7b294becdd0d51c1067307639dfdc516",
+    "url": "https://note.com/filostratt/n/n18f17ed2c781",
+    "title": "【人生の恥】2026年末、シェイクスピアがチャーハンを作る謎の動画で爆泣きした｜夢と幸福",
+    "summary": "⚠️注意この記事は淫夢要素を含むので初投稿ですが、R-18要素はありません 筆者はオナアキ、ライオン、チャーハンといった一連のAI作品群を視聴した上で記事を執筆しています 元動画 原曲にMVを付けたもの。 ニコニコ20周年で作られたのは奇跡 感想私はなんて不思議な夢を見たのだろう、いや、夢とも言い切れない、どんな...",
+    "published_at": "2026-12-28T23:24:10+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "23c0ddbbb8b5a0ad728ef187757904878e8b4845a655ea819ebaa5334998251e",
+    "url": "https://www.takchaso.com/entry/2026-bought",
+    "title": "2026年買ってよかったもの。 - No.26",
+    "summary": "7年ぶり？に買ってよかったもの記事を書きます。 2025年はマンション買ってリノベしたこともありベストバイ的なものが大量にあったのですが書き損ねた。 今年めっちゃ買ったわけではないものの、諸々のAIのおかげで購入品リストアップ・リンク作成などの工数が大幅に減らせそうだったので書いてみました。 ガジェット・...",
+    "published_at": "2026-12-28T14:08:16+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "9bce8b591624494a32d63715219e6069ee293c76bbdf8605fcae3cafeae9b685",
+    "url": "https://www.afpbb.com/articles/-/3669466",
+    "title": "プーチン氏、フィンランドへのロシア巡航ミサイル侵入を認める 謝罪は「極めて異例」",
+    "summary": "【12月29日 AFP】ロシアのウラジーミル・プーチン大統領は28日、ロシアの巡航ミサイルが先週、技術的な不具合でフィンランド領空に侵入したことを認めた。この事態は、フィンランドのNATO・EU加盟国の同盟国に警戒を広げていた。 国営テレビ局ロシア24が放送した記者団とのやりとりで、プーチン氏はこれに先立ち、12月23...",
+    "published_at": "2026-12-29T00:45:16+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "6ff2b51f8e076a8b04480964abf73c8a70a9f6c1aeaefb9844500fadba336f2c",
+    "url": "https://audit.science/",
+    "title": "What peer review missed",
+    "summary": "We use AI to recheck published studies. Compare images, trace repeated measurements and rerun the calculations yourself.",
+    "published_at": "2026-12-28T14:57:58+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hatena-all",
+        "name": "はてな：総合",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b0a25f471285ecf697aa803720eeedfba3e3c113e41c69c64ad8eda447481110",
+    "url": "https://github.com/fournarin/claymation",
+    "title": "Claymation with Three.js",
+    "summary": "Comments",
+    "published_at": "2026-12-28T16:52:49+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "78964c43db38e19403c6025e406ddcef8d104b741820902f2eae953ba1734340",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "title": "What will enter the public domain in 2027?",
+    "summary": "Comments",
+    "published_at": "2026-12-28T19:39:32+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "b851d3f2a487feb82c8cada14b2266eb8481405974e715fc4861bcf3216f0c69",
+    "url": "https://www.yanirnulman.com/humane",
+    "title": "Humane",
+    "summary": "Comments",
+    "published_at": "2026-12-29T01:13:50+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5b0c9ef24c7b23c839900d0e76f55f27de0b5197be5091d976342dd7dbf13bee",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "title": "Major breach of Ansible's official registry",
+    "summary": "Comments",
+    "published_at": "2026-12-28T17:00:54+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a534b5eba850301432bad96e8244acbe759f159d886a4f79ec42d8bb11138a11",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "summary": "Comments",
+    "published_at": "2026-12-28T22:13:22+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "663f61c0cb8fbb450a9c7297adea8334c23c899add3a8c7358cda456082691d1",
+    "url": "https://de-claude.net/",
+    "title": "Time to DeClaude",
+    "summary": "Comments",
+    "published_at": "2026-12-28T20:36:07+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "title": "The Mind of a DeepSeek Engineer",
+    "summary": "Comments",
+    "published_at": "2026-12-28T19:51:59+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "461ccd847b20b7fa2a2bf3cd225b61908c5c3f0b1587debd99b1e9b64b24179d",
+    "url": "https://openuncensored.com/",
+    "title": "OpenRouter for Uncensored Models",
+    "summary": "Comments",
+    "published_at": "2026-12-29T01:30:04+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "summary": "Comments",
+    "published_at": "2026-12-28T20:36:56+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c35101b40e23d40401d0bba1cb9ed39bd57bf40fd562be8ba13211b71b866fc3",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "summary": "Comments",
+    "published_at": "2026-12-28T20:16:25+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "6bcb3c634ce98d78ea756e1b552746b1ee3c491be590da1ce39dc32ad20807d1",
+    "url": "https://github.com/TheWhiteAmbit/dos64smp",
+    "title": "DOS64SMP – x86-64 DOS Extender",
+    "summary": "Comments",
+    "published_at": "2026-12-27T21:19:58+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "501251be32fd17e0e8a5907ac0cdf991f2d6bafb60de019979084f95178a9433",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "title": "Lockfree Programming: A Mental Model",
+    "summary": "Comments",
+    "published_at": "2026-12-27T02:22:32+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "c2ea7a20f52eff712769375991bd121cf8974fa0ceccee4bf1799a2393fab64b",
+    "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+    "title": "A rare look inside the shuttered San Francisco Centre mall",
+    "summary": "Comments",
+    "published_at": "2026-12-29T03:28:32+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "d7a82e5c52abe6cdfa734d893bd22304884bbdf38f61fc70332ce997089280dd",
+    "url": "https://inference.coop/",
+    "title": "Inference Cooperative",
+    "summary": "Comments",
+    "published_at": "2026-12-29T00:18:46+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5c04dd69f671ab41f9101dcd895f6ba04c44c7df819cb2d9a7349d6c615fe3fe",
+    "url": "https://github.com/swipt-automation/Swipterm",
+    "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+    "summary": "Comments",
+    "published_at": "2026-12-26T23:11:07+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "a3bcca28199d79e538563aa0756062337230779f3cbea40010b95af256e07dd1",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014875",
+    "title": "Mosquito biting preferences at a large music festival",
+    "summary": "Comments",
+    "published_at": "2026-12-28T19:36:56+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "6e755fa45f57c6a2bcfb70553a0c2cca559dc8d8cd5e776f73bf5e644f81e6e5",
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "summary": "Comments",
+    "published_at": "2026-12-28T21:28:47+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7167e0572ffda05ba1f18b894352fd54b21d14009607ac8b8e21886b0c46335b",
+    "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+    "title": "Springer Nature websites offline for days after cyberattack",
+    "summary": "Comments",
+    "published_at": "2026-12-29T01:05:50+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "e68c8e4e9479718e49fe6b444a345472b66e656ee8d265f48bdb4c06617724ec",
+    "url": "https://max.engineer/miyoo-flip-crpgs",
+    "title": "Old cRPGs on a Cheap Plastic Handheld",
+    "summary": "Comments",
+    "published_at": "2026-12-28T19:48:43+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "fda26de1e58e51f6f3a9a5e90eab1a567a37665517d3f5caa0b9b9f9ac342a2a",
+    "url": "https://lwn.net/Articles/1111617/",
+    "title": "Progress in the slow removal of high memory",
+    "summary": "Comments",
+    "published_at": "2026-12-28T23:09:32+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "de7d8dc5730ab8b8056312240bad5f4b6c5baf133ab030e0d37ed9481358b083",
+    "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+    "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+    "summary": "Comments",
+    "published_at": "2026-12-29T01:12:08+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "2d429679d4d9dfec2d969326e49f03b1da041e6ee706760f5242d526a7509b8c",
+    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+    "summary": "Comments",
+    "published_at": "2026-12-24T12:23:51+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7caa7145fe19d928a5c9314c56ab1e6923d431565d6c0f7360e4f4d08f987039",
+    "url": "https://www.qbasically.com/",
+    "title": "QBasically",
+    "summary": "Comments",
+    "published_at": "2026-12-28T15:40:59+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "cd9c7ff0f350464f4e34ab09ec81b62d27ed467e74acc71861bc48fdfcabf11b",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "summary": "Comments",
+    "published_at": "2026-12-28T12:36:17+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "faf2b867752ed04453bc7e5ed783d6522ac06407aebafbf1c468d28eaeb6ff79",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "summary": "Comments",
+    "published_at": "2026-12-28T20:36:38+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "845671c3f9d2d9f332368543e7624d349e99e009100ba2a5cdb42dd8dfbf0a5c",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "summary": "Comments",
+    "published_at": "2026-12-28T13:07:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "11ef0033fb2da45398f11d2ee2cf709c536dad77b80dfce42343ed21bb2a9129",
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "summary": "Comments",
+    "published_at": "2026-12-29T02:34:20+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "title": "Removing a fraud prevention test from Claude",
+    "summary": "Comments",
+    "published_at": "2026-12-29T01:18:53+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "7454ec2c90fa615f1dd0929dfc9ac5c1125bd02f08c3089c9faa464bedc3390a",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "summary": "Comments",
+    "published_at": "2026-12-28T20:39:57+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "category": "community"
+      }
+    ]
+  },
+  {
+    "id": "5fb16808d0be57498da7ce518bfa2141ec9bcb26036e5ac243da98dc0cb54547",
+    "url": "https://sreweekly.com/sre-weekly-issue-549/",
+    "title": "SRE Weekly Issue #549",
+    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Security incidents are up, and so is the toll on responders: Out-of-hours work: about half of responders Two incidents in one day: 38%, up from 18% Incidents take 20% of respond",
+    "published_at": "2026-12-28T05:03:52+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "sre-weekly",
+        "name": "SRE Weekly",
+        "category": "news"
+      }
+    ]
+  },
+  {
+    "id": "289ad11fdfbbe8f860360991ca9c577fc7bc946d685abdbbcbdd346aeecd423d",
+    "url": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/229b488f-b4bd-4d0f-82a0-605ad08b56ef.mp3",
+    "title": "#133 Organization記事レビュー機能＆BMP・WebP対応｜及川さん回振り返りと「Qiita感謝祭」告知",
+    "summary": "<今回のトーク内容> Organizationの記事レビュー機能（ベータ版）公開とAI時代の高速開発／BMP・WebP形式の画像アップロード対応とスライド操作バー自動非表示／及川卓也さん回振り返り・過去の経験が繋がる「コネクティング・ザ・ドッツ」／英会話サークルやテレアポ経験・エンジニアリングとマネジメントの相互補完／Qiita Advent Calendar 2026の締め切り案内と1月23日開催「Qiita感謝祭」告知／2026年の振り返りと来年の抱負 Qiita Adv",
+    "published_at": "2026-12-28T21:00:00+00:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "qiita-fm",
+        "name": "Qiita FM",
+        "category": "podcast"
+      }
+    ]
+  },
+  {
+    "id": "660a1f0028953d0c4cba6cd55d0f971fe17794ff980dc030b8f67ea0f38dc2bd",
+    "url": "https://backspace.fm/ep686/",
+    "title": "ドリキンのiPhoneカメラアプリGST-1、松尾さんのKindleリアルタイム翻訳、巨大化するIntelのチップ ep686",
+    "summary": "松尾公也、ドリキン、西川善司の3人回で、2026年最後のレギュラー回。オープニングは、自炊を再開した松尾公也の近況と自宅の立ち退き問題、ドリキンが自作の収録システムに入れた超低遅延モード、西川善司によるドリキンの3Dモデル制作者の募集から。12月29日14時からのスペシャル回に、元ソニー・インタラクティブエンタテインメントの吉田修平さんを迎えることも告知した。本題は、ドリキンが公開したiPhoneカメラアプリ「五撮カメラ GST-1」。レンジファインダーのように像を合わせて撮",
+    "published_at": "2026-12-29T12:00:00+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "backspace",
+        "name": "backspace.fm",
+        "category": "podcast"
+      }
+    ]
+  },
+  {
+    "id": "a45f47817f16fb8ef3bf39f69752e9cbbf32f7d87c442e11a1f184a4bfc78928",
+    "url": "https://backspace.fm/ai-moderingu-271229ban/",
+    "title": "AI モデリング 271229版",
+    "summary": "",
+    "published_at": "2026-12-29T10:11:02+09:00",
+    "collected_at": "2026-12-29T13:12:48.295661+09:00",
+    "sources": [
+      {
+        "id": "backspace",
+        "name": "backspace.fm",
+        "category": "podcast"
+      }
+    ]
+  }
+]
