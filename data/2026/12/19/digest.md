@@ -9,16 +9,16 @@
 - [Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ](https://qiita.com/shahin0809/items/f24231fe7a023a9d219e) — Qiita
 - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — Hacker News
 - [「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに](https://forest.watch.impress.co.jp/docs/news/2166278.html) — はてな：テクノロジー
+- [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/) — DevelopersIO
 - [クラファン5,000万円超の『誓いノ淵』現体制での開発中止を発表。上級騎士なるにぃ氏「私の見通しの甘さが原因」―開発費の内訳も公開 | Game\*Spark - 国内・海外ゲーム情報サイト](https://www.gamespark.jp/article/2026/12/18/176302.html) — はてな：総合
-- [Rustでホットリロードを実現する仕組みを追う](https://zenn.dev/uniquevision/articles/e1509097c79e8d) — Zenn
 
 ## 企業の実践・技術ブログ
 
 - [ドメイン参加済みの EC2 Windows インスタンスから AMI を作成し、別のインスタンスとしてドメインに参加させる方法](https://dev.classmethod.jp/articles/ec2-windows-domain-joined-ami-clone-sysprep/) — DevelopersIO
 - [Observing BGP during an RPKI outage](https://blog.cloudflare.com/bgp-during-rpki-outage/) — Cloudflare Blog
 - [EC2のリザーブドインスタンスを買おうとして全然買えなかった話](https://dev.classmethod.jp/articles/ec2-reserved-instance-payment-pending-queued-purchase/) — DevelopersIO
-- [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/) — DevelopersIO
 - [OpenCode のデスクトップ版で使えるモデルをローカル LLM 用の Ollama だけに制限してみた](https://dev.classmethod.jp/articles/opencode-desktop-policies-ollama-only/) — DevelopersIO
+- [95B の MoE 「Mistral 5 Nano Preview」 を NVIDIA DGX Spark で試してみた](https://dev.classmethod.jp/articles/dgx-spark-mistral-5-nano-first-touch/) — DevelopersIO
 
 ## 公式の更新情報
 
